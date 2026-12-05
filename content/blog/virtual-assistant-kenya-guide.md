@@ -1,5 +1,5 @@
 ---
-title: "Virtual Assistant Kenya: Services, Skills and Hiring Considerations"
+title: "Virtual Assistant Kenya: Services, Skills and Hiring Guide"
 description: "Hiring a virtual assistant in Kenya: common services, skills to look for, how to assess candidates, time zones, data protection and working arrangements."
 category: "Kenya & Africa Outsourcing"
 date: 2026-10-23

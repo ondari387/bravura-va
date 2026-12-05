@@ -11,9 +11,14 @@ import { serviceBySlug } from "@/content/catalog";
 import type { LocationPage } from "@/content/locations";
 import type { Crumb } from "@/components/ui/Breadcrumbs";
 import { serviceSchema } from "@/lib/seo";
+import { getPostMetas } from "@/lib/blog";
+import { locationGuides } from "@/content/locations/guides";
+import { PostCard } from "./BlogPreview";
 
 export function LocationTemplate({ page, crumbs, path, children }: { page: LocationPage; crumbs: Crumb[]; path: string; children?: React.ReactNode }) {
   const isMarket = Boolean(page.currency);
+  const metas = getPostMetas();
+  const guides = (locationGuides[page.slug] || []).map((g) => metas.find((m) => m.slug === g)).filter(Boolean) as ReturnType<typeof getPostMetas>;
   const svc = page.services.map(serviceBySlug).filter(Boolean) as NonNullable<ReturnType<typeof serviceBySlug>>[];
   return (
     <>
@@ -139,6 +144,15 @@ export function LocationTemplate({ page, crumbs, path, children }: { page: Locat
       )}
 
       {children}
+
+      {guides.length > 0 && (
+        <Section tone="white">
+          <SectionHeading eyebrow="Guides" title={`Guides for ${page.name} Businesses`} description="Practical reading on hiring, managing and working with a remote virtual assistant." />
+          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {guides.map((p) => <PostCard key={p.slug} p={p} />)}
+          </div>
+        </Section>
+      )}
 
       <WhyChoose cta={false} tone="off" />
       <HowItWorks tone="white" />

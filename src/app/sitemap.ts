@@ -6,7 +6,9 @@ import { locationPages } from "@/content/locations";
 import { getPostMetas } from "@/lib/blog";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date().toISOString();
+  // Date the site's core content last changed. Bump it when pages change materially,
+  // so search engines can trust lastmod instead of seeing a new date on every deploy.
+  const now = "2026-12-04";
   const core = [
     ["/", 1], ["/services/", 0.9], ["/industries/", 0.8], ["/how-it-works/", 0.8], ["/why-tendaji-va/", 0.7],
     ["/pricing/", 0.8], ["/case-studies/", 0.6], ["/testimonials/", 0.5], ["/human-ai-virtual-assistants/", 0.7],

@@ -12,6 +12,9 @@ import { FAQSection } from "@/components/sections/FAQSection";
 import { ContactSection } from "@/components/sections/ContactSection";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { pageMeta, serviceSchema } from "@/lib/seo";
+import { getPostMetas } from "@/lib/blog";
+import { industryGuides, defaultIndustryGuides } from "@/content/industries/guides";
+import { PostCard } from "@/components/sections/BlogPreview";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -28,6 +31,8 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
   const c = getIndustryContent(slug);
   const meta = industryBySlug(slug);
   if (!c || !meta) notFound();
+  const metas = getPostMetas();
+  const guides = (industryGuides[slug] || defaultIndustryGuides).map((g) => metas.find((m) => m.slug === g)).filter(Boolean) as ReturnType<typeof getPostMetas>;
   const svc = c.services.map(serviceBySlug).filter(Boolean) as NonNullable<ReturnType<typeof serviceBySlug>>[];
   const others = industries.filter((i) => i.group === meta.group && i.slug !== slug).concat(industries.filter((i) => i.group !== meta.group)).slice(0, 4);
 
@@ -136,6 +141,13 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
           </div>
         </div>
       </Section>
+
+      {guides.length > 0 && (
+        <Section tone="off">
+          <SectionHeading eyebrow="Guides" title={`Guides for ${meta.name}`} description="Practical reading on delegating to a remote virtual assistant." />
+          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">{guides.map((p) => <PostCard key={p.slug} p={p} />)}</div>
+        </Section>
+      )}
 
       <FAQSection faqs={c.faqs} title={`${meta.name} FAQs`} tone="white" description={`Questions ${meta.name.toLowerCase()} businesses often ask about remote support.`} />
 

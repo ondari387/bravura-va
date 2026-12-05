@@ -3,7 +3,7 @@ import type { ServiceContent } from "./types";
 export const adminServices: ServiceContent[] = [
   {
     slug: "administrative-support",
-    metaTitle: "Administrative & Executive Virtual Assistant Services | Tendaji VA | Tendaji VA",
+    metaTitle: "Administrative Virtual Assistant Services | Tendaji VA",
     metaDescription: "Hire an administrative virtual assistant for inbox, calendar, travel, documents, CRM updates and follow-ups. Human-led support for US, UK, AU and CA firms.",
     hero: {
       eyebrow: "Admin & Executive Support",

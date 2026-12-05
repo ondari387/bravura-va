@@ -60,7 +60,7 @@ export const operationsServices: ServiceContent[] = [
   },
   {
     slug: "real-estate-virtual-assistant",
-    metaTitle: "Real Estate Virtual Assistant | Listing, Lead & Transaction Admin | Tendaji VA",
+    metaTitle: "Real Estate Virtual Assistant | Listings, Leads & Admin",
     metaDescription: "Real estate virtual assistants for listing admin, lead follow-up, showing coordination, CRM updates and transaction paperwork organisation.",
     hero: {
       eyebrow: "Real Estate Virtual Assistant",
@@ -116,7 +116,7 @@ export const operationsServices: ServiceContent[] = [
   },
   {
     slug: "recruitment-virtual-assistant",
-    metaTitle: "Recruitment Virtual Assistant | Sourcing, Scheduling & ATS Support | Tendaji VA",
+    metaTitle: "Recruitment Virtual Assistant | Sourcing & Scheduling",
     metaDescription: "Recruitment virtual assistants for candidate sourcing research, interview scheduling, ATS admin, candidate communication and job postings.",
     hero: {
       eyebrow: "Recruitment Virtual Assistant",
@@ -172,7 +172,7 @@ export const operationsServices: ServiceContent[] = [
   },
   {
     slug: "bookkeeping-virtual-assistant",
-    metaTitle: "Bookkeeping Virtual Assistant | Invoice & Receipt Admin Support | Tendaji VA",
+    metaTitle: "Bookkeeping Virtual Assistant | Invoices & Receipts",
     metaDescription: "Bookkeeping admin support: receipt capture, invoice prep, bill logging and payment reminders, so your books are ready for your accountant.",
     hero: {
       eyebrow: "Bookkeeping Support",
@@ -284,7 +284,7 @@ export const operationsServices: ServiceContent[] = [
   },
   {
     slug: "operations-support",
-    metaTitle: "Operations Support Virtual Assistant | Processes, Vendors & Back-Office | Tendaji VA",
+    metaTitle: "Operations Support Virtual Assistant | Back-Office Help",
     metaDescription: "Operations support virtual assistants for SOP documentation, vendor coordination, internal tools admin and reporting that keep a growing business running.",
     hero: {
       eyebrow: "Operations Support",

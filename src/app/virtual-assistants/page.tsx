@@ -9,7 +9,7 @@ import { marketPages, originPages } from "@/content/locations";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
-  title: "International Virtual Assistant Services | Worldwide Remote Support",
+  title: "International Virtual Assistant Services | Worldwide Support",
   description: "Human-led virtual assistants from Nairobi for businesses in the USA, UK, Australia, Canada, New Zealand, Ireland, the UAE and worldwide. Compare time zones and how it works.",
   path: "/virtual-assistants/",
 });

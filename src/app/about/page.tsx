@@ -13,7 +13,7 @@ import { publishedTeam } from "@/content/team";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
-  title: "About Tendaji VA | Human-Led Virtual Assistants From Nairobi, Kenya",
+  title: "About Tendaji VA | Human-Led Virtual Assistants, Nairobi",
   description: "Tendaji VA is a Nairobi-based virtual assistant company helping businesses in the USA, UK, Australia and Canada delegate to dependable, human-led support.",
   path: "/about/",
 });

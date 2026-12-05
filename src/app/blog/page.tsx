@@ -7,7 +7,7 @@ import { getPostMetas, blogCategories } from "@/lib/blog";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
-  title: "Blog | Virtual Assistant Guides, Delegation & Remote Work Insights",
+  title: "Virtual Assistant Blog | Hiring & Delegation Guides",
   description: "Practical guides on hiring virtual assistants, outsourcing to Kenya, AI vs human support, what to delegate and managing remote teams across time zones.",
   path: "/blog/",
 });

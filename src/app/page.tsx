@@ -23,7 +23,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
   title: "Virtual Assistant Services for Small Businesses | Tendaji VA",
-  description: "Hire reliable, human-led virtual assistants from Nairobi, Kenya. Admin, customer support, Shopify and more for businesses in the USA, UK, Australia and Canada.",
+  description: "Human-led virtual assistants from Nairobi, Kenya for admin, customer support and Shopify. Serving the USA, UK, Australia, Canada, Ireland, NZ and the UAE.",
   path: "/",
 });
 

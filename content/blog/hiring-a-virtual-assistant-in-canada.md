@@ -1,5 +1,5 @@
 ---
-title: "Hiring a Virtual Assistant in Canada: What Canadian Businesses Should Know"
+title: "Hiring a Virtual Assistant in Canada: Complete Guide"
 description: "Hiring a virtual assistant in Canada: what to delegate, working across Canadian time zones, PIPEDA and CASL considerations, currency and onboarding."
 category: "International Business"
 date: 2026-10-26

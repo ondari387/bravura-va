@@ -3,7 +3,7 @@ import type { ServiceContent } from "./types";
 export const customerServices: ServiceContent[] = [
   {
     slug: "customer-support",
-    metaTitle: "Customer Support Virtual Assistant | Email & Live Chat Support | Tendaji VA",
+    metaTitle: "Customer Support Virtual Assistant | Email & Live Chat",
     metaDescription: "Outsourced customer support virtual assistants for email, live chat, phone (where agreed), tickets, order enquiries and escalations. Human-led, from Nairobi.",
     hero: {
       eyebrow: "Customer Support",
@@ -60,7 +60,7 @@ export const customerServices: ServiceContent[] = [
   },
   {
     slug: "virtual-receptionist",
-    metaTitle: "Virtual Receptionist Services | Remote Call Answering & Booking | Tendaji VA",
+    metaTitle: "Virtual Receptionist Services | Call Answering & Booking",
     metaDescription: "A virtual receptionist to answer calls, take messages, screen enquiries and book appointments, so no customer or lead slips through.",
     hero: {
       eyebrow: "Virtual Receptionist",
@@ -116,7 +116,7 @@ export const customerServices: ServiceContent[] = [
   },
   {
     slug: "lead-generation",
-    metaTitle: "Lead Generation Virtual Assistant | Prospect Research & Lists | Tendaji VA",
+    metaTitle: "Lead Generation Virtual Assistant | Prospect Research",
     metaDescription: "Lead generation virtual assistants for prospect research, list building, contact verification, lead qualification and CRM entry. Human-led B2B support.",
     hero: {
       eyebrow: "Lead Generation",
@@ -172,7 +172,7 @@ export const customerServices: ServiceContent[] = [
   },
   {
     slug: "sales-support",
-    metaTitle: "Sales Support Virtual Assistant | CRM, Follow-ups & Appointment Setting | Tendaji VA",
+    metaTitle: "Sales Support Virtual Assistant | CRM & Follow-Ups",
     metaDescription: "Sales support virtual assistants for CRM admin, lead qualification, appointment setting, follow-ups and pipeline updates, so your sellers can sell.",
     hero: {
       eyebrow: "Sales Support",

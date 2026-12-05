@@ -18,7 +18,7 @@ const servicesCol = [
   ["Bookkeeping Support", "/services/bookkeeping-virtual-assistant/"],
 ];
 const exploreCol = [
-  ["About Us", "/about/"], ["Industries", "/industries/"], ["How It Works", "/how-it-works/"], ["Pricing", "/pricing/"], ["Book a Consultation", "/book-a-call/"],
+  ["About Us", "/about/"], ["Why Tendaji VA", "/why-tendaji-va/"], ["Industries", "/industries/"], ["How It Works", "/how-it-works/"], ["Pricing", "/pricing/"], ["Book a Consultation", "/book-a-call/"],
   ["Case Studies", "/case-studies/"], ["Testimonials", "/testimonials/"], ["Blog", "/blog/"], ["Contact", "/contact/"],
 ];
 const marketsCol = [

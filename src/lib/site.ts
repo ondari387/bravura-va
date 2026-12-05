@@ -6,7 +6,7 @@ export const site = {
   tagline: "The home of reliable, human-led virtual assistants.",
   url: (process.env.NEXT_PUBLIC_SITE_URL || "https://tendaji-va.co.ke").replace(/\/$/, ""),
   description:
-    "Tendaji VA is a virtual assistant company in Nairobi, Kenya, providing human-led remote support to startups and small businesses across the USA, UK, Australia and Canada.",
+    "Tendaji VA is a virtual assistant company in Nairobi, Kenya, providing human-led remote support to startups and small businesses in the USA, UK, Australia, Canada, New Zealand, Ireland, the UAE and worldwide.",
   phone: "+254 714 089 042",
   phoneHref: "tel:+254714089042",
   email: "va@tendaji-va.co.ke",

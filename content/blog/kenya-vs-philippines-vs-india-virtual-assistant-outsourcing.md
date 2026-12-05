@@ -1,5 +1,5 @@
 ---
-title: "Kenya vs Philippines vs India: Comparing Virtual Assistant Outsourcing"
+title: "Kenya vs Philippines vs India for Virtual Assistants"
 description: "Kenya vs the Philippines vs India for virtual assistant outsourcing: time zones, language, industry maturity and skills compared, and how to choose."
 category: "Kenya & Africa Outsourcing"
 date: 2026-10-23
