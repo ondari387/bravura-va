@@ -7,6 +7,6 @@ export const locationGuides: Record<string, string[]> = {
   "new-zealand": ["hiring-a-virtual-assistant-in-new-zealand", "managing-virtual-assistants-across-time-zones", "how-to-outsource-customer-support-to-a-virtual-assistant"],
   ireland: ["hiring-a-virtual-assistant-in-ireland", "gdpr-and-hiring-a-virtual-assistant-outside-the-uk-or-eu", "virtual-assistant-onboarding-checklist"],
   uae: ["hiring-a-virtual-assistant-in-dubai-uae", "virtual-assistants-for-real-estate-agents", "what-to-look-for-in-an-international-virtual-assistant-agency"],
-  kenya: ["virtual-assistant-kenya-guide", "why-nairobi-is-emerging-as-a-remote-business-support-destination", "kenya-vs-philippines-vs-india-virtual-assistant-outsourcing"],
-  africa: ["hiring-virtual-assistants-in-africa", "virtual-assistant-kenya-guide", "kenya-vs-philippines-vs-india-virtual-assistant-outsourcing"],
+  kenya: ["how-to-choose-a-virtual-assistant-company-in-kenya", "hiring-a-virtual-assistant-in-nairobi", "kenyan-virtual-assistant-cost"],
+  africa: ["why-east-africa-is-the-smart-choice-for-outsourcing", "kenya-vs-south-africa-vs-nigeria-virtual-assistants", "remote-work-in-africa-2027"],
 };
