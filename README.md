@@ -8,8 +8,10 @@ Production-ready marketing website for **Tendaji VA**, built with Next.js (App R
 npm install
 cp .env.example .env.local   # then fill in the values you have
 npm run dev                  # http://localhost:3000
-npm run build && npm start   # production build
+npm run build && npm start   # production build (static files in ./out)
 ```
+
+The site is exported as static files, so visits use no ISR Reads on Vercel. Redirects, headers and image sizes live in `vercel.json`. The two forms are standalone functions in `/api`; test them and the resized photos on a Vercel preview, because `npm run dev` and `npm start` don't include them.
 
 Requires Node.js 18.18+ (Node 20 or 22 recommended).
 
