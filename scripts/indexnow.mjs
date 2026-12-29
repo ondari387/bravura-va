@@ -8,7 +8,7 @@ if (process.env.VERCEL_ENV !== "production" || !(process.env.NEXT_PUBLIC_SITE_UR
   process.exit(0);
 }
 try {
-  const xml = fs.readFileSync(".next/server/app/sitemap.xml.body", "utf8");
+  const xml = fs.readFileSync("out/sitemap.xml", "utf8");
   const urlList = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]).slice(0, 10000);
   const res = await fetch("https://api.indexnow.org/indexnow", {
     method: "POST",

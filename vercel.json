@@ -1,0 +1,186 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "trailingSlash": true,
+  "images": {
+    "sizes": [
+      16,
+      32,
+      48,
+      64,
+      96,
+      128,
+      256,
+      384,
+      640,
+      750,
+      828,
+      1080,
+      1200,
+      1920,
+      2048,
+      3840
+    ],
+    "formats": [
+      "image/avif",
+      "image/webp"
+    ],
+    "minimumCacheTTL": 31536000,
+    "localPatterns": [
+      {
+        "pathname": "^/images/.*$",
+        "search": ""
+      }
+    ]
+  },
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "va.bravura.co.ke"
+        }
+      ],
+      "destination": "https://tendaji-va.co.ke/$1",
+      "permanent": true
+    },
+    {
+      "source": "/home{/}?",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/why-bravura-va{/}?",
+      "destination": "/why-tendaji-va/",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us{/}?",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/about-us{/}?",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/book{/}?",
+      "destination": "/book-a-call/",
+      "permanent": true
+    },
+    {
+      "source": "/privacy{/}?",
+      "destination": "/privacy-policy/",
+      "permanent": true
+    },
+    {
+      "source": "/terms{/}?",
+      "destination": "/terms-of-service/",
+      "permanent": true
+    },
+    {
+      "source": "/virtual-assistants/usa{/}?",
+      "destination": "/virtual-assistant-usa/",
+      "permanent": true
+    },
+    {
+      "source": "/virtual-assistants/usa/:path*{/}?",
+      "destination": "/virtual-assistant-usa/",
+      "permanent": true
+    },
+    {
+      "source": "/virtual-assistants/uk{/}?",
+      "destination": "/virtual-assistant-uk/",
+      "permanent": true
+    },
+    {
+      "source": "/virtual-assistants/uk/:path*{/}?",
+      "destination": "/virtual-assistant-uk/",
+      "permanent": true
+    },
+    {
+      "source": "/virtual-assistants/australia{/}?",
+      "destination": "/virtual-assistant-australia/",
+      "permanent": true
+    },
+    {
+      "source": "/virtual-assistants/australia/:path*{/}?",
+      "destination": "/virtual-assistant-australia/",
+      "permanent": true
+    },
+    {
+      "source": "/virtual-assistants/canada{/}?",
+      "destination": "/virtual-assistant-canada/",
+      "permanent": true
+    },
+    {
+      "source": "/virtual-assistants/canada/:path*{/}?",
+      "destination": "/virtual-assistant-canada/",
+      "permanent": true
+    },
+    {
+      "source": "/virtual-assistants/kenya{/}?",
+      "destination": "/virtual-assistant-kenya/",
+      "permanent": true
+    },
+    {
+      "source": "/virtual-assistants/kenya/:path*{/}?",
+      "destination": "/virtual-assistant-kenya/",
+      "permanent": true
+    },
+    {
+      "source": "/virtual-assistants/africa{/}?",
+      "destination": "/virtual-assistant-africa/",
+      "permanent": true
+    },
+    {
+      "source": "/virtual-assistants/africa/:path*{/}?",
+      "destination": "/virtual-assistant-africa/",
+      "permanent": true
+    },
+    {
+      "source": "/services/website-technical-support{/}?",
+      "destination": "/services/wordpress-virtual-assistant/",
+      "permanent": true
+    },
+    {
+      "source": "/services/bookkeeping-administration{/}?",
+      "destination": "/services/bookkeeping-virtual-assistant/",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        }
+      ]
+    },
+    {
+      "source": "/_next/static/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ]
+}

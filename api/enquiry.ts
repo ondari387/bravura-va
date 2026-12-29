@@ -1,8 +1,11 @@
-import { NextResponse } from "next/server";
-import { validateEnquiry, type EnquiryPayload } from "@/lib/forms";
-import { supabaseConfigured, supabaseInsert } from "@/lib/server/supabase";
-import { resendConfigured, sendEmail } from "@/lib/server/resend";
-import { notificationEmail, autoReplyEmail } from "@/lib/server/enquiryEmails";
+/**
+ * Standalone Vercel Function at /api/enquiry/. It lives outside src/app because the site is exported as static
+ * files (see next.config.mjs). Use relative imports ending in .js here: the "@/" alias only works inside Next.js.
+ */
+import { validateEnquiry, type EnquiryPayload } from "../src/lib/forms.js";
+import { supabaseConfigured, supabaseInsert } from "../src/lib/server/supabase.js";
+import { resendConfigured, sendEmail } from "../src/lib/server/resend.js";
+import { notificationEmail, autoReplyEmail } from "../src/lib/server/enquiryEmails.js";
 
 // Simple in-memory rate limit (per server instance). For multi-instance hosting,
 // replace with a shared store or your provider's rate limiting.
@@ -17,17 +20,17 @@ function limited(ip: string) {
 
 export async function POST(req: Request) {
   let body: Partial<EnquiryPayload>;
-  try { body = await req.json(); } catch { return NextResponse.json({ ok: false, error: "Invalid request." }, { status: 400 }); }
+  try { body = await req.json(); } catch { return Response.json({ ok: false, error: "Invalid request." }, { status: 400 }); }
 
   // Spam protection: honeypot field + minimum completion time.
-  if (body.website) return NextResponse.json({ ok: true });
-  if (typeof body.elapsedMs === "number" && body.elapsedMs < 2500) return NextResponse.json({ ok: true });
+  if (body.website) return Response.json({ ok: true });
+  if (typeof body.elapsedMs === "number" && body.elapsedMs < 2500) return Response.json({ ok: true });
 
   const ip = req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "unknown";
-  if (limited(ip)) return NextResponse.json({ ok: false, error: "Too many submissions. Please try again later or email us directly." }, { status: 429 });
+  if (limited(ip)) return Response.json({ ok: false, error: "Too many submissions. Please try again later or email us directly." }, { status: 429 });
 
   const errors = validateEnquiry(body);
-  if (Object.keys(errors).length) return NextResponse.json({ ok: false, errors }, { status: 422 });
+  if (Object.keys(errors).length) return Response.json({ ok: false, errors }, { status: 422 });
 
   const record = {
     formType: body.formType || "general",
@@ -44,9 +47,9 @@ export async function POST(req: Request) {
   if (!supabaseConfigured && !webhook) {
     if (process.env.NODE_ENV !== "production") {
       console.info("[enquiry] No storage configured. Submission logged only:", record);
-      return NextResponse.json({ ok: true, delivered: false });
+      return Response.json({ ok: true, delivered: false });
     }
-    return NextResponse.json({ ok: false, notConfigured: true, error: "Our online form isn't connected yet." }, { status: 503 });
+    return Response.json({ ok: false, notConfigured: true, error: "Our online form isn't connected yet." }, { status: 503 });
   }
 
   // 1. Save the enquiry (Supabase first, optional webhook as well).
@@ -76,7 +79,7 @@ export async function POST(req: Request) {
     }
   } catch (e) {
     console.error("[enquiry] saving failed", e);
-    return NextResponse.json({ ok: false, error: "We couldn't send your message just now." }, { status: 502 });
+    return Response.json({ ok: false, error: "We couldn't send your message just now." }, { status: 502 });
   }
 
   // 2. Email notifications. The enquiry is already saved, so email problems don't fail the request.
@@ -88,5 +91,5 @@ export async function POST(req: Request) {
     results.forEach((r) => { if (r.status === "rejected") console.error("[enquiry] email failed", r.reason); });
   }
 
-  return NextResponse.json({ ok: true, delivered: true });
+  return Response.json({ ok: true, delivered: true });
 }

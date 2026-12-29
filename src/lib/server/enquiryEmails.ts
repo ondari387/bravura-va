@@ -1,5 +1,5 @@
-import { esc } from "./resend";
-import { site } from "@/lib/site";
+import { esc } from "./resend.js";
+import { site } from "../site.js";
 
 // Logo for email headers. Email apps can't use web fonts or SVG, so this is the hosted PNG, sized in HTML.
 const logo = (variant: "white" | "dark") =>

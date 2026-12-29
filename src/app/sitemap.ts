@@ -5,6 +5,8 @@ import { industryContent } from "@/content/industries";
 import { locationPages } from "@/content/locations";
 import { getPostMetas } from "@/lib/blog";
 
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   // Date the site's core content last changed. Bump it when pages change materially,
   // so search engines can trust lastmod instead of seeing a new date on every deploy.
