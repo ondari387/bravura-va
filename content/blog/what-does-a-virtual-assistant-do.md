@@ -1,18 +1,37 @@
 ---
-title: "What Does a Virtual Assistant Do? A Practical Guide"
-description: "What does a virtual assistant do? Inbox and calendar, customer support, CRM updates, e-commerce admin and more, plus what they don't do and how to decide."
+title: "What Is a Virtual Assistant and What Do They Do?"
+description: "A virtual assistant is a remote professional who handles admin, customer support and other business tasks. See daily duties, examples and what they cost."
 category: "Hiring Guides"
 date: 2026-10-26
+updated: 2027-01-02
 image: womanDeskNotebook
 featured: true
-keywords: ["what does a virtual assistant do", "virtual assistant tasks", "virtual assistant services", "hire a virtual assistant"]
+keywords: ["what does a virtual assistant do", "what is a virtual assistant", "who is a virtual assistant", "virtual assistant duties and responsibilities", "virtual assistant meaning"]
 related: ["tasks-small-business-owners-can-delegate-to-virtual-assistants", "how-to-hire-your-first-virtual-assistant", "hourly-vs-monthly-virtual-assistant-services"]
 cta: "Wondering what you could hand over first? Let's map it out together."
 ---
 
 **A virtual assistant (VA) is a professional who handles business tasks for you remotely.** They work from their own location using the same cloud tools your team uses, such as email, shared drives, your CRM, helpdesk or online store, and take ownership of recurring work so you can focus on customers, decisions and growth.
 
-That's the short answer. The more useful answer depends on the kind of help your business needs, so this guide walks through the main types of work, what a VA typically doesn't do, and how to work out what to delegate.
+## What is a virtual assistant?
+
+A virtual assistant is a real person who supports your business remotely. In business, "VA" is short for virtual assistant. Some work for themselves as freelancers, and others work through an agency that matches, trains and supports them. The term is also used for AI tools such as chatbots, but this guide is about people.
+
+## What does a virtual assistant do on a daily basis?
+
+A typical day for an admin-focused assistant looks like this:
+
+| Time | Task |
+|---|---|
+| Start of day | Sort the inbox, flag what's urgent and draft replies |
+| Morning | Confirm meetings, update the calendar and prepare notes |
+| Midday | Answer customer emails and update the CRM |
+| Afternoon | Data entry, research, invoices or social posts |
+| End of day | Send a short summary of what's done and what needs you |
+
+## Virtual assistant duties and responsibilities
+
+The full answer depends on the kind of help your business needs, so this guide walks through the main types of work, what a VA typically doesn't do, and how to work out what to delegate.
 
 ## The main types of work a virtual assistant handles
 
@@ -90,6 +109,24 @@ The middle group is your starting job description. Good first candidates are tas
 ## How much does a virtual assistant cost?
 
 It depends on the hours you need, the skills involved, where the assistant is based and how you hire. Some providers charge by the hour; others offer monthly packages. We explain the trade-offs in [Hourly vs Monthly Virtual Assistant Services](/blog/hourly-vs-monthly-virtual-assistant-services/) and [How Much Does a Virtual Assistant Cost?](/blog/how-much-does-a-virtual-assistant-cost/).
+
+## Common questions
+
+### Who is a virtual assistant, and what do they do?
+
+A virtual assistant is a remote professional who takes on tasks such as email, scheduling, customer support, data entry and research, so a business owner can focus on work only they can do.
+
+### What is the role of a virtual assistant in a small business?
+
+To keep routine work moving. That usually means replying to customers, keeping records up to date, chasing invoices and making sure nothing is forgotten.
+
+### What can a virtual assistant do that AI can't?
+
+Take responsibility. A person can judge what matters, handle an upset customer, notice when something looks wrong and follow up until it's finished.
+
+### How much does a virtual assistant cost?
+
+Tendaji VA assistants start from $7 an hour. See [what affects the price](/blog/how-much-does-a-virtual-assistant-cost/).
 
 ## In summary
 

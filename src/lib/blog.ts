@@ -30,7 +30,10 @@ function parse(file: string): Post {
     const ext = /^https?:\/\//.test(href) && !href.includes("tendaji-va.co.ke") && !href.includes("va.bravura.co.ke");
     return `<a href="${href}"${ext ? ' target="_blank" rel="noopener noreferrer"' : ""}>${text}</a>`;
   };
-  const html = marked.parse(content, { renderer, async: false }) as string;
+  // Wide tables scroll sideways on phones instead of being cut off.
+  const html = (marked.parse(content, { renderer, async: false }) as string)
+    .replace(/<table>/g, '<div class="table-scroll" tabindex="0" role="region" aria-label="Table"><table>')
+    .replace(/<\/table>/g, "</table></div>");
   return {
     slug,
     title: data.title,

@@ -3,6 +3,7 @@ import { PageHero } from "@/components/sections/PageHero";
 import { Section, SectionHeading } from "@/components/ui/Section";
 import { Icon } from "@/components/ui/Icon";
 import { PricingCards } from "@/components/sections/PricingCards";
+import { SavingsCalculator } from "@/components/sections/SavingsCalculator";
 import { BusinessValue } from "@/components/sections/BusinessValue";
 import { FAQSection } from "@/components/sections/FAQSection";
 import { ContactSection } from "@/components/sections/ContactSection";
@@ -12,8 +13,8 @@ import { faqGroups } from "@/content/faqs";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
-  title: "Virtual Assistant Pricing | Hourly & Monthly VA Support | Tendaji VA",
-  description: "Virtual assistant pricing: hourly support or Essential, Growth and Dedicated monthly packages, quoted in USD, GBP, AUD or CAD. Request a free quote.",
+  title: "Virtual Assistant Pricing: From $7 an Hour | Tendaji VA",
+  description: "Virtual assistant pricing from $7 an hour per VA. University-educated assistants in Kenya, hourly or monthly, matched within 48 hours. Get a free quote.",
   path: "/pricing/",
 });
 
@@ -30,7 +31,8 @@ export default function PricingPage() {
       <PageHero
         crumbs={[{ name: "Pricing", href: "/pricing/" }]}
         eyebrow="Pricing"
-        title="Flexible Virtual Assistant Support. Built Around Your Business."
+        title="Virtual Assistant Pricing"
+        tagline="From $7 an hour, per assistant."
         description="No surprise fees. Choose hourly help or a monthly package, and we'll send a clear quote in your currency after a short conversation."
         secondary={{ href: "#quote", label: "Request a Quote" }}
         compact
@@ -67,6 +69,7 @@ export default function PricingPage() {
           ))}
         </div>
       </Section>
+      <SavingsCalculator />
       <BusinessValue tone="white" />
       <FAQSection faqs={pricingFaqs} title="Pricing FAQs" tone="white" more />
       <ContactSection id="quote" formType="quote" title="Request Your Tailored Quote" submitLabel="Request My Quote" />

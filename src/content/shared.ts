@@ -21,19 +21,19 @@ export const humanAiCards: { title: string; text: string; icon: IconName }[] = [
 export const whyBenefits: { title: string; text: string; icon: IconName }[] = [
   { title: "Human-led support", text: "Real people who understand context, notice when something looks wrong and take responsibility for finishing the job.", icon: "heartHandshake" },
   { title: "Flexible arrangements", text: "Hourly help, a monthly package or a dedicated assistant. Support is reviewed as your workload changes.", icon: "shuffle" },
-  { title: "Skilled assistance", text: "Nairobi-based professionals with strong written English who are comfortable in the cloud tools your team already uses.", icon: "userCheck" },
+  { title: "University-educated", text: "Our assistants are university-educated in Kenya, with strong written English and experience in the cloud tools your team already uses.", icon: "graduation" },
   { title: "Clear communication", text: "Agreed channels, response expectations and regular check-ins, so you always know what is done and what needs you.", icon: "message" },
   { title: "Agreed working-hour overlap", text: "We agree the hours that overlap with your day before work starts. No vague promises of round-the-clock cover.", icon: "clock" },
-  { title: "Practical onboarding", text: "We document how you like things done as we go, so support improves every week instead of starting from scratch.", icon: "clipboard" },
+  { title: "Onboarded in 48 hours", text: "Once your scope is agreed, we match you with an assistant and start onboarding within 48 hours. We document how you like things done as we go.", icon: "zap" },
   { title: "Responsible AI use", text: "AI tools only where you approve them, with a person checking every output and no confidential data in unapproved tools.", icon: "bot" },
-  { title: "Cost-conscious outsourcing", text: "Add capable support without the recruitment, payroll and office overheads that come with a local hire.", icon: "coins" },
+  { title: "From $7 an hour", text: "Add capable support without the recruitment, payroll and office overheads that come with a local hire.", icon: "coins" },
 ];
 
 export const steps: { n: string; title: string; text: string; icon: IconName }[] = [
   { n: "01", title: "Tell us what you need", text: "Book a free consultation or send an enquiry, and tell us which tasks are taking up your time.", icon: "phoneCall" },
   { n: "02", title: "Discuss your workflow", text: "We talk through your tools, processes, priorities, communication preferences and the working-hour overlap you need.", icon: "workflow" },
   { n: "03", title: "Agree scope and pricing", text: "You receive a clear written proposal covering tasks, availability, hours and price, with no obligation.", icon: "clipboard" },
-  { n: "04", title: "Onboard and delegate", text: "We set up secure access, document your first processes and you start handing work over, with regular check-ins.", icon: "rocket" },
+  { n: "04", title: "Onboard within 48 hours", text: "We match you with an assistant, set up secure access, document your first processes and you start handing work over, with regular check-ins.", icon: "rocket" },
 ];
 
 export const pricingFactors: { title: string; text: string; icon: IconName }[] = [

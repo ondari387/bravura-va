@@ -4,6 +4,7 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { industryContent, getIndustryContent } from "@/content/industries";
 import { industryBySlug, serviceBySlug, industries } from "@/content/catalog";
+import { industryH1 } from "@/content/headings";
 import { img } from "@/content/images";
 import { PageHero } from "@/components/sections/PageHero";
 import { Section, SectionHeading } from "@/components/ui/Section";
@@ -40,8 +41,9 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
     <>
       <PageHero
         crumbs={[{ name: "Industries", href: "/industries/" }, { name: meta.name, href: `/industries/${slug}/` }]}
-        eyebrow={c.eyebrow}
-        title={c.headline}
+        eyebrow="Industries we support"
+        title={industryH1[slug] || c.headline}
+        tagline={industryH1[slug] ? c.headline : undefined}
         description={<p>{c.intro}</p>}
         image={meta.image}
         secondary={{ href: "#tasks", label: "What You Can Delegate" }}

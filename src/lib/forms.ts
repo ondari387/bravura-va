@@ -6,7 +6,7 @@ export const contactMethodOptions = ["Email", "Phone call", "WhatsApp", "Video c
 export const startOptions = ["As soon as possible", "Within a month", "In 1-3 months", "Just exploring"];
 
 export type EnquiryPayload = {
-  formType: "contact" | "quote" | "service" | "general";
+  formType: "contact" | "quote" | "service" | "general" | "popup";
   name: string; email: string; phone?: string; company?: string; country?: string; service?: string;
   message: string; tasks?: string[]; hours?: string; overlap?: string; start?: string; budget?: string; contactMethod?: string;
   utm?: Record<string, string>;
@@ -26,4 +26,5 @@ export function validateEnquiry(p: Partial<EnquiryPayload>) {
   return errors;
 }
 
+export const isPhone = (v: string) => /^[+()\d\s.-]{7,20}$/.test(v.trim()) && v.replace(/\D/g, "").length >= 7;
 export const isEmail = (v: string) => emailRe.test(v.trim());

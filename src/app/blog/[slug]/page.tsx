@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getAllPosts, getPost, getRelated, formatDate } from "@/lib/blog";
+import { blogLinks } from "@/content/blogLinks";
 import { img } from "@/content/images";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { Section, SectionHeading } from "@/components/ui/Section";
@@ -70,6 +71,14 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
           </aside>
           <article className="min-w-0 max-w-3xl">
             <div className="prose-brand" dangerouslySetInnerHTML={{ __html: p.html }} />
+            {blogLinks[slug] && (
+              <nav aria-labelledby="relevant-pages" className="mt-12 rounded-3xl bg-aqua-pale p-6 sm:p-8">
+                <h2 id="relevant-pages" className="font-heading text-lg font-extrabold">Relevant to this guide</h2>
+                <ul className="mt-3 space-y-2">
+                  {blogLinks[slug].map(([label, path]) => <li key={path}><Link href={path} className="font-semibold text-teal underline underline-offset-2 hover:text-ink">{label}</Link></li>)}
+                </ul>
+              </nav>
+            )}
             {p.sources && p.sources.length > 0 && (
               <section aria-labelledby="sources" className="mt-12 rounded-3xl bg-offwhite p-6 sm:p-8">
                 <h2 id="sources" className="font-heading text-lg font-extrabold">Sources and further reading</h2>

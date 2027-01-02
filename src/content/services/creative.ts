@@ -115,7 +115,7 @@ export const creativeServices: ServiceContent[] = [
   },
   {
     slug: "social-media-management",
-    metaTitle: "Social Media Virtual Assistant | Scheduling & Community",
+    metaTitle: "Social Media Virtual Assistant Services From $7/hr",
     metaDescription: "Social media virtual assistants for content calendars, scheduling, community replies and monthly reporting across LinkedIn, Instagram and Facebook.",
     hero: {
       eyebrow: "Social Media Support",
@@ -171,7 +171,7 @@ export const creativeServices: ServiceContent[] = [
   },
   {
     slug: "wordpress-virtual-assistant",
-    metaTitle: "WordPress Virtual Assistant | Content & Site Maintenance",
+    metaTitle: "WordPress Virtual Assistant Services From $7/hr",
     metaDescription: "A WordPress virtual assistant for content uploads, blog publishing, page updates, image optimisation and routine plugin admin. Not custom development.",
     hero: {
       eyebrow: "WordPress Virtual Assistant",

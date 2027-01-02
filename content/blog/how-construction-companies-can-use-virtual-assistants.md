@@ -1,13 +1,16 @@
 ---
-title: "How Construction Companies Can Use Virtual Assistants"
-description: "How construction companies use virtual assistants: document control, bid admin, subcontractor scheduling, compliance tracking and invoicing."
+title: "Virtual Assistant for Construction Companies: A Guide"
+description: "How a construction virtual assistant helps contractors: bids, scheduling, document control, compliance and invoicing. See tasks, tools, costs and setup."
 category: "Industry Guides"
 date: 2026-10-23
+updated: 2027-01-02
 image: teamDiscussion
-keywords: ["virtual assistant for construction companies", "construction admin support", "contractor virtual assistant", "construction document control"]
+keywords: ["construction virtual assistant", "virtual assistant for construction company", "virtual assistant for contractors", "contractor virtual assistant", "virtual assistant services for construction companies"]
 related: ["tasks-small-business-owners-can-delegate-to-virtual-assistants", "how-to-build-a-remote-support-team", "virtual-assistant-vs-full-time-employee"]
 cta: "Keep projects moving without the paperwork pile-up. Let's talk."
 ---
+
+**A construction virtual assistant handles office work for builders and contractors: bid paperwork, subcontractor scheduling, document control, compliance dates, invoices and client updates. Site work, estimating judgment and safety decisions stay with your team. Tendaji VA assistants start from $7 an hour.**
 
 Construction is hands-on work, but running a construction business involves a mountain of paperwork. Estimates, bids, permits, insurance certificates, change orders, schedules and invoices all need managing, often by owners and project managers who would rather be on site.
 
@@ -95,6 +98,20 @@ Depending on your business: Procore, Buildertrend, Fieldwire, Jobber, ServiceTit
 ## Time zones and construction
 
 Construction days start early. If your assistant is in a different time zone, plan the day's schedule confirmations the evening before and use the overlap window for urgent coordination. Assistants in Nairobi, for instance, overlap well with UK and Australian working hours and US mornings.
+
+## Common questions
+
+### What can a virtual assistant do for a contractor?
+
+Answer enquiries, book estimate visits, follow up quotes, schedule subcontractors, track insurance certificates and chase invoices.
+
+### Do virtual assistants know construction software?
+
+Many have used tools such as Procore, Buildertrend or Jobber. Tell us what you use and we'll confirm the fit before you start.
+
+### How much does a construction virtual assistant cost?
+
+From $7 an hour with us. Live cover in your time zone or specialist software skills can cost more.
 
 ## Putting it together
 

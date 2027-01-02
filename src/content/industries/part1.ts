@@ -3,7 +3,7 @@ import type { IndustryContent } from "./types";
 export const industriesPart1: IndustryContent[] = [
   {
     slug: "startups",
-    metaTitle: "Virtual Assistants for Startups | Founder & Startup Support | Tendaji VA",
+    metaTitle: "Virtual Assistant for Startups and Founders | From $7/hr",
     metaDescription: "Virtual assistants for startup founders: inbox and calendar, investor update prep, research, customer support and operations, without early full-time hires.",
     eyebrow: "Virtual assistants for startups",
     headline: "Building a Startup? You Don't Have to Build It Alone.",

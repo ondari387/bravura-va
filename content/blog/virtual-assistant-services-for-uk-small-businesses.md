@@ -1,13 +1,16 @@
 ---
-title: "Virtual Assistant Services for UK Small Businesses"
-description: "Virtual assistant services for UK small businesses: what to delegate, UK vs overseas options, time zones, UK GDPR and how to get started."
+title: "Virtual PA and VA Services for UK Small Businesses"
+description: "Virtual PA services for UK entrepreneurs and SMEs: what to delegate, UK vs overseas costs, UK GDPR and how to start. Support in London, Edinburgh and beyond."
 category: "International Business"
 date: 2026-10-23
+updated: 2027-01-02
 image: womanGlasses
-keywords: ["virtual assistant UK", "virtual PA UK", "hire virtual assistant UK", "remote administrative support UK"]
+keywords: ["virtual pa services for entrepreneurs", "virtual assistant services for SMEs", "virtual PA to support business growth", "affordable virtual assistant UK", "virtual assistant UK"]
 related: ["how-to-hire-your-first-virtual-assistant", "tasks-small-business-owners-can-delegate-to-virtual-assistants", "managing-virtual-assistants-across-time-zones"]
 cta: "UK business? Get a virtual PA who works your hours."
 ---
+
+**UK small businesses and entrepreneurs use virtual assistants and virtual PAs for diary, inbox, customer service, invoicing and marketing admin. You can hire a UK-based assistant or a lower-cost overseas one. Tendaji VA provides virtual PAs from Nairobi, two to three hours ahead of the UK, from $7 an hour, and can quote in pounds.**
 
 UK small businesses face a familiar squeeze: rising costs, tight margins and owners who end up doing everything themselves. A virtual assistant, or "virtual PA," as many in the UK say, can be a practical way to get capable help without the commitment of a full-time hire.
 
@@ -21,6 +24,21 @@ In the UK, the terms are often used interchangeably. Broadly:
 - A **virtual assistant** may support the business more widely: customer enquiries, admin, marketing or operations.
 
 What matters most is defining the work clearly, whatever you call the role.
+
+## Virtual PA services for entrepreneurs and business growth
+
+If you run the business yourself, growth often stalls because you're also the person booking meetings and chasing invoices. A virtual PA helps most when they take on:
+
+- **Your diary:** protecting time for sales, clients and planning
+- **Follow-ups:** making sure every enquiry and quote gets a reply
+- **Client admin:** onboarding forms, documents and reminders
+- **Invoicing:** sending them on time and chasing politely
+
+Start with five to ten hours a week, then add hours as the work proves itself.
+
+## Do you need a virtual assistant near you?
+
+Usually not. Almost everything a virtual PA does happens in email, your calendar and cloud tools, so location rarely matters. We support businesses remotely in London, Edinburgh, Manchester, Birmingham, Cheltenham and across the UK. We don't have a UK office, so if you need someone to attend meetings or handle post in person, choose a local assistant.
 
 ## What UK small businesses delegate
 
@@ -113,6 +131,20 @@ Our guide to [hiring your first virtual assistant](/blog/how-to-hire-your-first-
 - **Wednesday:** Invoices raised and payment chasers sent
 - **Thursday:** Social posts scheduled for the following week
 - **Friday:** End-of-week summary and next week's diary review
+
+## Common questions
+
+### How much do virtual PA services cost in the UK?
+
+UK-based assistants usually charge more, because of UK living costs. Our assistants in Kenya start from $7 an hour, and we can quote in pounds. Our [pricing page](/pricing/) explains what affects the rate.
+
+### What is an affordable virtual assistant option for UK SMEs?
+
+An overseas assistant who works UK hours. Nairobi is only two to three hours ahead, so you get same-day replies without UK rates.
+
+### Can a virtual PA help a sole trader?
+
+Yes. Sole traders often start with a few hours a week of inbox, diary and invoicing support.
 
 ## Next steps
 

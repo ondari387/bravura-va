@@ -13,8 +13,8 @@ export function Testimonials({ tone = "white" }: { tone?: "white" | "off" | "pal
   if (publishedTestimonials.length > 0) {
     return (
       <Section tone={tone}>
-        <SectionHeading eyebrow="Client experiences" title="The Right Support Makes a Real Difference." />
-        <div className="mt-12"><TestimonialCarousel items={publishedTestimonials} /></div>
+        <SectionHeading eyebrow="Client experiences" title="What Clients Say About Our Team" description="Google reviews of Bravura, our design and development company. The same people support Tendaji VA clients." />
+        <div className="mt-16"><TestimonialCarousel items={publishedTestimonials} /></div>
       </Section>
     );
   }
@@ -36,7 +36,7 @@ export function Testimonials({ tone = "white" }: { tone?: "white" | "off" | "pal
       </div>
       <div className="mt-10 flex flex-col items-center gap-3 text-center">
         <p className="text-ink-muted">Want to see how support could look for your business?</p>
-        <ButtonLink href="/case-studies/" variant="secondary" arrow>See Illustrative Use Cases</ButtonLink>
+        <ButtonLink href="/case-studies/" variant="secondary" arrow>See Our Case Studies</ButtonLink>
       </div>
     </Section>
   );

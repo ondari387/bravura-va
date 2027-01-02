@@ -6,9 +6,9 @@ import { ButtonLink } from "@/components/ui/Button";
 import { cn } from "@/lib/cn";
 
 export function PageHero({
-  eyebrow, title, description, crumbs, image, primaryLabel = "Book a Free Consultation", secondary, children, compact,
+  eyebrow, title, tagline, description, crumbs, image, primaryLabel = "Book a Free Consultation", secondary, children, compact,
 }: {
-  eyebrow?: string; title: React.ReactNode; description?: React.ReactNode; crumbs: Crumb[]; image?: ImageKey;
+  eyebrow?: string; title: React.ReactNode; tagline?: string; description?: React.ReactNode; crumbs: Crumb[]; image?: ImageKey;
   primaryLabel?: string | null; secondary?: { href: string; label: string }; children?: React.ReactNode; compact?: boolean;
 }) {
   return (
@@ -20,6 +20,7 @@ export function PageHero({
           <Breadcrumbs items={crumbs} />
           {eyebrow && <p className="eyebrow">{eyebrow}</p>}
           <h1 className="h-display mt-4">{title}</h1>
+          {tagline && <p className="mt-5 max-w-2xl font-heading text-xl font-bold text-teal sm:text-2xl">{tagline}</p>}
           {description && <div className="lead mt-6 max-w-2xl">{description}</div>}
           {(primaryLabel || secondary) && (
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">

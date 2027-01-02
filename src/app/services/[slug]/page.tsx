@@ -8,6 +8,7 @@ import { industryContent } from "@/content/industries";
 import { getAllPosts } from "@/lib/blog";
 import { PostCard } from "@/components/sections/BlogPreview";
 import { CTABand } from "@/components/sections/CTABand";
+import { serviceH1 } from "@/content/headings";
 import { img } from "@/content/images";
 import { PageHero } from "@/components/sections/PageHero";
 import { Section, SectionHeading } from "@/components/ui/Section";
@@ -45,8 +46,9 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     <>
       <PageHero
         crumbs={[{ name: "Services", href: "/services/" }, { name: meta.name, href: `/services/${slug}/` }]}
-        eyebrow={s.hero.eyebrow}
-        title={s.hero.headline}
+        eyebrow={cat.name}
+        title={serviceH1[slug] || s.hero.headline}
+        tagline={serviceH1[slug] ? s.hero.headline : undefined}
         description={<p>{s.hero.intro}</p>}
         image={meta.image}
         secondary={{ href: "#tasks", label: "See What We Handle" }}

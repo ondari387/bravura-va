@@ -1,13 +1,25 @@
 ---
-title: "Virtual Assistant Agency vs Freelancer: What Should You Choose?"
-description: "Virtual assistant agency vs freelancer: compare vetting, cost, continuity, quality control, flexibility and accountability to choose the right fit."
+title: "VA Agency vs Freelancer: Which Should You Hire?"
+description: "VA agency vs freelancer compared side by side: cost, vetting, cover, quality and contracts, with a quick guide to choosing the right one for your business."
 category: "Hiring Guides"
 date: 2026-10-23
+updated: 2027-01-02
 image: twoWomenTalking
-keywords: ["virtual assistant agency vs freelancer", "VA agency", "freelance virtual assistant", "managed virtual assistant service"]
+keywords: ["va agency vs freelancer", "virtual assistant agency vs freelancer", "freelance va vs managed service", "virtual assistant vs freelancer"]
 related: ["what-to-look-for-in-an-international-virtual-assistant-agency", "how-much-does-a-virtual-assistant-cost", "how-to-hire-your-first-virtual-assistant"]
 cta: "Curious how a managed VA service works? Let's walk you through it."
 ---
+
+**Choose a freelancer for a one-off project or a rare skill, when you have time to recruit and manage. Choose a VA agency for ongoing work, when you want someone else to handle matching, quality and cover. Freelancers can look cheaper per hour, but you take on the recruiting, checking and replacing.**
+
+| | Freelance VA | VA agency (managed service) |
+|---|---|---|
+| **Finding someone** | You advertise, interview and test | The agency matches you |
+| **Price** | Set by the freelancer | Set by the agency, often with onboarding included |
+| **Cover for sickness or leave** | Rarely | Usually arranged for you |
+| **Quality checks** | Your job | Shared with the agency |
+| **Contract** | With an individual | With a business |
+| **Best for** | Projects and niche skills | Ongoing support |
 
 Once you've decided to hire a virtual assistant, the next decision is *how*. Broadly, you can hire an independent freelancer, often through a marketplace, or work with a virtual assistant agency that provides a managed service.
 
@@ -97,6 +109,20 @@ Still unsure? Answer these four questions:
 4. **Do you need a rare, specialist skill for a short period?** A carefully chosen freelancer may be ideal.
 
 There's no wrong answer, some businesses use an agency for core support and occasional freelancers for specialist projects.
+
+## Common questions
+
+### Is it better to hire a freelance VA or use a managed service?
+
+For regular weekly work, a managed service is usually easier, because someone else handles matching and cover. For a single project, a freelancer is often the better fit.
+
+### Is a virtual assistant the same as a freelancer?
+
+Not always. "Virtual assistant" describes the work, and "freelancer" describes how someone is hired. Some virtual assistants are freelancers, and others work through an agency.
+
+### Should a medical practice use an agency or a freelancer?
+
+Patient privacy comes first. Whichever you choose, check confidentiality terms, access controls and the health privacy rules that apply to you before sharing any data.
 
 ## Where to go from here
 

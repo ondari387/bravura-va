@@ -1,17 +1,39 @@
 ---
 title: "How Much Does a Virtual Assistant Cost in 2027?"
-description: "How much does a virtual assistant cost? What drives pricing (hours, skills, location, hiring model, hidden costs) and how to compare quotes fairly."
+description: "How much does a virtual assistant cost in 2027? Compare rates in Kenya, South Africa and the US, what drives the price and how to compare quotes fairly."
 category: "Hiring Guides"
 date: 2026-10-23
+updated: 2027-01-02
 image: womanDeskNotebook
-keywords: ["virtual assistant cost", "virtual assistant pricing", "how much does a virtual assistant cost", "VA rates"]
+keywords: ["virtual assistant cost", "how much is a VA", "virtual assistant rates", "cost of virtual assistant in South Africa", "virtual assistant pricing South Africa"]
 related: ["virtual-assistant-vs-full-time-employee", "virtual-assistant-agency-vs-freelancer", "how-to-hire-a-virtual-assistant-in-the-usa"]
 cta: "Want a clear, no-obligation quote for your business? Let's talk."
+sources:
+  - ["RecruitMyMom: virtual assistant rates in South Africa, 2026", "https://www.recruitmymom.co.za/blog/virtual-assistant-rates-2026"]
+  - ["US Bureau of Labor Statistics: secretaries and administrative assistants", "https://www.bls.gov/ooh/office-and-administrative-support/secretaries-and-administrative-assistants.htm"]
 ---
 
 "How much does a virtual assistant cost?" is one of the first questions business owners ask, and one of the hardest to answer with a single number. Prices vary widely, and published rates rarely tell the whole story.
 
-Rather than quote figures that will be out of date or don't apply to your situation, this guide explains **what drives the cost** of virtual assistance, the hidden costs most people forget, and how to compare options fairly as you plan for 2027.
+Our own assistants in Kenya start from **$7 an hour**. By comparison, the [median US administrative assistant](https://www.bls.gov/ooh/office-and-administrative-support/secretaries-and-administrative-assistants.htm) earned $23.23 an hour in May 2025, before benefits and payroll costs. You can compare the two for your own hours with our [savings calculator](/virtual-assistant-savings-calculator/).
+
+This guide explains **what drives the cost** of virtual assistance, the hidden costs most people forget, and how to compare options fairly as you plan for 2027.
+
+## Virtual assistant rates by country
+
+| Country | Typical rate | Notes |
+|---|---|---|
+| Kenya | From $7 an hour with Tendaji VA | Managed service, matching and onboarding included |
+| South Africa | R250 to R650 an hour | Depends on experience and specialism |
+| United States | $23.23 an hour median wage | Employed admin assistant, before benefits |
+
+*Sources are listed at the end. These figures measure slightly different things (agency price, market rate and wage), so use them as a guide, not an exact comparison.*
+
+### Cost of a virtual assistant in South Africa
+
+RecruitMyMom, a South African recruitment company, puts most virtual assistants there at **R250 to R650 an hour** in 2026. Basic admin and data capture sit at R250 to R300, personal assistants and bookkeepers at R300 to R400, and executive assistants or specialists from R400.
+
+If you run a South African business, a Kenyan assistant is worth comparing. Nairobi is one hour ahead of Johannesburg, so you share almost the whole working day. Read [Kenya vs South Africa vs Nigeria](/blog/kenya-vs-south-africa-vs-nigeria-virtual-assistants/).
 
 ## Why VA pricing varies so much
 
@@ -105,7 +127,7 @@ Usually, yes. Starting with a part-time arrangement focused on a few clearly def
 
 ## How Tendaji VA approaches pricing
 
-We don't publish one-size-fits-all packages because the right support depends on your workload. Instead, we have a short consultation, understand the hours, skills and working-hour overlap you need, and give you a clear, written quote, with no obligation. You can read more on our [pricing page](/pricing/).
+Support starts from **$7 an hour per assistant**. The final price depends on your workload, so we have a short consultation, understand the hours, skills and working-hour overlap you need, and give you a clear, written quote, with no obligation. You can read more on our [pricing page](/pricing/).
 
 ## Questions to ask yourself before requesting quotes
 

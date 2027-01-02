@@ -1,10 +1,11 @@
 ---
-title: "Hiring a Virtual Assistant in New Zealand: A Practical Guide"
-description: "How New Zealand businesses hire a virtual assistant: what to delegate, making the time difference work for you, the Privacy Act 2020, the UEMA and getting started."
+title: "Virtual Assistant NZ: How to Hire One in New Zealand"
+description: "Hiring a virtual assistant in NZ: costs, what to delegate, overnight turnaround, the Privacy Act 2020 and how to start. For Wellington, Auckland and beyond."
 category: "International Business"
 date: 2026-12-04
+updated: 2027-01-02
 image: womanCafe
-keywords: ["virtual assistant New Zealand", "hire a virtual assistant NZ", "offshore virtual assistant New Zealand", "remote admin support New Zealand", "virtual assistant Auckland"]
+keywords: ["virtual assistant nz", "virtual assistant new zealand", "virtual assistant wellington", "hire a virtual assistant nz"]
 related: ["hiring-a-virtual-assistant-in-australia", "managing-virtual-assistants-across-time-zones", "how-to-hire-your-first-virtual-assistant"]
 cta: "New Zealand business? Let's plan support that's ready when you start your day."
 sources:
@@ -95,6 +96,20 @@ Ask for a written quote that states the currency, the hours or scope included an
 2. **Week 2:** your assistant works with daily handovers and your feedback
 3. **Week 3:** lighter review and a few new tasks
 4. **Week 4:** review what's working and decide what to delegate next
+
+## Common questions
+
+### How much does a virtual assistant cost for an NZ business?
+
+Tendaji VA assistants start from $7 (US dollars) an hour. We confirm your price in writing, including the currency.
+
+### Do you support businesses in Wellington, Auckland and Christchurch?
+
+Yes. We work remotely, so we support businesses anywhere in New Zealand. We don't have an NZ office.
+
+### What should I look for in a virtual assistant company?
+
+Clear written English, a named point of contact, secure access practices and cover when your assistant is away. Ask how they'd handle the 9 to 10 hour time difference.
 
 ## In summary
 

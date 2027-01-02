@@ -136,7 +136,7 @@ export const industriesPart2: IndustryContent[] = [
   },
   {
     slug: "construction",
-    metaTitle: "Virtual Assistants for Construction Companies & Contractors | Tendaji VA",
+    metaTitle: "Construction Virtual Assistant Services for Contractors",
     metaDescription: "Construction virtual assistants for document control, bid and estimate admin, subcontractor scheduling, compliance paperwork and invoicing admin.",
     eyebrow: "Virtual assistants for construction",
     headline: "Keep Projects Moving Without Getting Buried in Paperwork.",

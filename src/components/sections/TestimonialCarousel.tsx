@@ -33,8 +33,9 @@ export function TestimonialCarousel({ items }: { items: Testimonial[] }) {
           )}
           <div>
             <p className="font-heading font-extrabold text-ink">{t.name}</p>
-            <p className="text-sm text-ink-muted">{t.position}, {t.company} | {t.country}</p>
-            {t.verified && <p className="mt-1 flex items-center gap-1 text-xs font-semibold text-teal"><Icon name="checkCircle" className="h-3.5 w-3.5" />Verified client</p>}
+            <p className="text-sm text-ink-muted">{[[t.position, t.company].filter(Boolean).join(", "), t.country].filter(Boolean).join(" | ")}</p>
+            {t.source && <p className="mt-1 text-sm"><a href={t.source.url} target="_blank" rel="noopener noreferrer" className="font-semibold text-teal underline underline-offset-2">{t.source.label}</a></p>}
+            {t.verified && !t.source && <p className="mt-1 flex items-center gap-1 text-xs font-semibold text-teal"><Icon name="checkCircle" className="h-3.5 w-3.5" />Verified client</p>}
           </div>
         </figcaption>
         {t.videoUrl && <a href={t.videoUrl} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-2 font-semibold text-teal underline"><Icon name="play" className="h-4 w-4" />Watch video testimonial</a>}
