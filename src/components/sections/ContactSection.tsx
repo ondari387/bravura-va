@@ -11,7 +11,7 @@ export function ContactSection({
   return (
     <section id={id} className="bg-aqua-pale py-16 sm:py-20 lg:py-24">
       <div className="container-x grid gap-6 lg:grid-cols-[0.85fr_1.15fr]">
-        <div className="relative overflow-hidden rounded-[2.25rem] bg-orange p-8 text-teal sm:p-10">
+        <div className="relative overflow-hidden min-w-0 rounded-[2.25rem] bg-orange p-5 text-teal min-[360px]:p-8 sm:p-10">
           <div aria-hidden="true" className="absolute -bottom-16 -right-16 h-56 w-56 rounded-full bg-white/25" />
           <div aria-hidden="true" className="absolute right-10 top-10 h-14 w-14 rounded-full border-[10px] border-teal/15" />
           <div className="relative">
@@ -39,7 +39,7 @@ export function ContactSection({
             </ul>
           </div>
         </div>
-        <div className="rounded-[2.25rem] bg-white/60 p-6 ring-1 ring-aqua/40 sm:p-10">
+        <div className="min-w-0 rounded-[2.25rem] bg-white/60 p-5 min-[360px]:p-6 ring-1 ring-aqua/40 sm:p-10">
           <h2 className="font-heading text-2xl font-extrabold sm:text-3xl">{title}</h2>
           <p className="mb-6 mt-2 text-ink-muted">Share a few details and we&apos;ll reply by email to arrange next steps.</p>
           <EnquiryForm formType={formType} defaultService={defaultService} submitLabel={submitLabel} />

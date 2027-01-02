@@ -2,27 +2,27 @@ import Image from "next/image";
 import { img } from "@/content/images";
 import { BookCallButton } from "@/components/layout/Booking";
 import { ButtonLink } from "@/components/ui/Button";
-import { Icon } from "@/components/ui/Icon";
 
+/** Full-photo hero. Phones: photo on top fading into the teal. Desktop: photo fills the right and fades left behind the words. */
 export function HomeHero() {
   return (
-    <section className="bg-aqua-pale">
-      <div className="container-x grid items-center gap-10 py-10 sm:py-14 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16 lg:py-16">
-        <div>
-          <h1 className="h-display">Hire a Virtual Assistant You Can Rely On, in 48 Hours</h1>
-          <p className="lead mt-6 max-w-xl">University-educated, AI-fluent assistants in Kenya, supporting businesses worldwide. From $7 an hour, with matching and onboarding taken care of.</p>
+    <section className="relative overflow-hidden bg-teal text-white">
+      <div className="relative h-[330px] sm:h-[440px] lg:absolute lg:inset-y-0 lg:right-0 lg:h-full lg:w-[72%] xl:w-[80%]">
+        <Image src={img.vaHeadset.src} alt={img.vaHeadset.alt} fill priority sizes="(min-width:1024px) 80vw, 100vw" className="object-cover object-[62%_5%]" />
+        <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-teal via-teal/0 to-teal/0 lg:hidden" />
+        <div aria-hidden="true" className="absolute inset-0 hidden bg-[linear-gradient(90deg,#0D292D_2%,rgba(13,41,45,0.93)_20%,rgba(13,41,45,0.5)_37%,rgba(13,41,45,0)_56%)] lg:block" />
+      </div>
+      <div className="container-x relative -mt-10 pb-14 lg:mt-0 lg:flex lg:min-h-[600px] xl:min-h-[660px] lg:items-center lg:py-16">
+        <div className="lg:max-w-[460px] xl:max-w-[620px]">
+          <h1 className="font-heading font-extrabold tracking-tight text-white">
+            <span className="block text-[2.1rem] leading-[1.1] text-balance sm:text-5xl lg:text-[2.6rem] lg:leading-[1.08] xl:text-[3.4rem]">Hire a Virtual Assistant You Can Rely On</span>{" "}
+            <span className="mt-2 block whitespace-nowrap text-[clamp(2.5rem,14.5vw,3.5rem)] font-black leading-none text-orange sm:text-[5.5rem] lg:mt-3 lg:text-[5rem] xl:text-[6.75rem]">in 48 Hours</span>
+          </h1>
+          <p className="mt-6 max-w-[500px] text-lg leading-relaxed text-aqua-pale lg:mt-7 lg:text-xl lg:leading-relaxed">University-educated, AI-fluent assistants in Kenya, supporting businesses worldwide. From $7 an hour.</p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <BookCallButton source="home_hero">Book a Free Consultation</BookCallButton>
-            <ButtonLink href="/pricing/#quote" variant="secondary">Request a Quote</ButtonLink>
+            <BookCallButton source="home_hero" variant="orange">Book a Free Consultation</BookCallButton>
+            <ButtonLink href="/pricing/#quote" variant="outlineLight">Request a Quote</ButtonLink>
           </div>
-          <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 font-semibold text-ink" aria-label="What to expect">
-            {["Part-time or full-time", "Hours that overlap with yours", "One assistant or a whole team"].map((t) => (
-              <li key={t} className="flex items-center gap-2"><Icon name="check" className="h-4 w-4 text-teal" />{t}</li>
-            ))}
-          </ul>
-        </div>
-        <div className="relative aspect-[4/3] overflow-hidden rounded-5xl lg:aspect-[9/10]">
-          <Image src={img.vaHeadset.src} alt={img.vaHeadset.alt} fill priority sizes="(min-width:1024px) 540px, 92vw" className="object-cover object-[62%_50%]" />
         </div>
       </div>
     </section>
