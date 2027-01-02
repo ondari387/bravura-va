@@ -1,4 +1,6 @@
+import Image from "next/image";
 import Link from "next/link";
+import { img } from "@/content/images";
 import { publishedStats } from "@/content/stats";
 import { Section } from "@/components/ui/Section";
 import { Icon, type IconName } from "@/components/ui/Icon";
@@ -17,23 +19,26 @@ export function Results() {
   const facts = publishedStats.filter((s) => s.id !== "hours");
   return (
     <Section tone="white" id="results">
-      <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-20">
+      <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
         <div>
           <h2 className="h-section">Get About 15 Hours Back Every Week</h2>
           <p className="lead mt-5 max-w-lg">That&apos;s what we save a typical client. Your assistant takes on the everyday jobs, and you spend the time on customers, sales or going home earlier.</p>
-          <p className="mt-4 text-sm text-ink-muted">Our own estimate, averaged across clients.</p>
-        </div>
-        <ul className="divide-y divide-teal/10">
+          <ul className="mt-6 divide-y divide-teal/10">
           {handedOver.map((h) => (
             <li key={h.href}>
-              <Link href={h.href} className="group flex items-center gap-5 py-5">
+              <Link href={h.href} className="group flex items-center gap-5 py-4">
                 <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-aqua text-teal transition group-hover:bg-orange"><Icon name={h.icon} className="h-5 w-5" /></span>
                 <span className="min-w-0 flex-1"><span className="block font-heading text-lg font-extrabold">{h.task}</span><span className="text-ink-muted">{h.detail}</span></span>
                 <Icon name="arrowRight" className="h-5 w-5 shrink-0 text-teal transition group-hover:translate-x-1" />
               </Link>
             </li>
           ))}
-        </ul>
+          </ul>
+          <p className="mt-4 text-sm text-ink-muted">Hours saved are our own estimate, averaged across clients.</p>
+        </div>
+        <div className="relative order-first aspect-[4/3] overflow-hidden rounded-5xl lg:order-last lg:aspect-[4/5]">
+          <Image src={img.vaHomeOffice.src} alt={img.vaHomeOffice.alt} fill sizes="(min-width:1024px) 560px, 92vw" className="object-cover object-[46%_50%]" />
+        </div>
       </div>
 
       <dl className="mt-14 grid grid-cols-2 gap-x-6 border-t border-teal/15 lg:grid-cols-5">
