@@ -34,7 +34,7 @@ export default function FAQPage() {
           </div>
         </div>
       </Section>
-      <CTABand title="Still Have Questions?" description="Book a free consultation or send us a message. We'll give you honest answers, even if the answer is that we're not the right fit." />
+      <CTABand title="Still Have Questions?" description="Book a free call and ask us anything. Or tap the jobs you'd like to hand over and we'll show you how it would work." />
       <JsonLd data={faqSchema(allFaqs)} />
     </>
   );

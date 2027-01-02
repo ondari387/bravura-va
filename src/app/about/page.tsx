@@ -33,7 +33,7 @@ export default function AboutPage() {
         crumbs={[{ name: "About Us", href: "/about/" }]}
         eyebrow="About Tendaji VA"
         title="Behind Every Growing Business Is Support That Makes a Difference."
-        description="Tendaji VA is a virtual assistant and remote business support company headquartered in Nairobi, Kenya. We help startups, entrepreneurs, executives and growing businesses across the USA, UK, Australia and Canada hand over the work that slows them down, to real people who care about getting it right."
+        description="Tendaji VA is a virtual assistant and remote business support company headquartered in Nairobi, Kenya. We help startups, entrepreneurs, executives and growing businesses around the world hand over the work that slows them down, to real people who care about getting it right."
         image="teamTableLaptops"
       />
 

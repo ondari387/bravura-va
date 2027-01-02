@@ -50,7 +50,7 @@ export function Footer() {
           <div>
             <Image src="/images/brand/tendaji-va-logo-white.png" alt="Tendaji VA" width={932} height={180} sizes="212px" className="h-8 w-auto" />
             <p className="mt-5 text-[15px] leading-relaxed text-white/70">
-              Tendaji VA provides professional remote business support to entrepreneurs, startups and growing companies across the USA, UK, Australia and Canada.
+              Tendaji VA provides professional remote business support to entrepreneurs, startups and growing companies around the world.
             </p>
             <p className="mt-3 flex items-center gap-2 text-[15px] font-semibold text-white"><Icon name="mapPin" className="h-4 w-4 text-orange" />Based in Nairobi, Kenya.</p>
             {activeSocials.length > 0 && (

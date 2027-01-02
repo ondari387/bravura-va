@@ -96,7 +96,7 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
         <h2 className="h-section">More Case Studies</h2>
         <div className="mt-10"><CaseStudyCards items={more} /></div>
       </Section>
-      <CTABand title="What Would You Hand Over First?" description="Tell us what's taking up your week. We'll match you with an assistant within 48 hours, from $7 an hour." />
+      <CTABand />
       <JsonLd data={{
         "@context": "https://schema.org", "@type": "Article", headline: c.title, description: c.metaDescription,
         image: [`${site.url}${c.logo}`], datePublished: checked, dateModified: checked, url: absoluteUrl(path), mainEntityOfPage: absoluteUrl(path),

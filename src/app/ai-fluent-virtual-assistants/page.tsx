@@ -81,8 +81,8 @@ export default function AiFluentPage() {
         </div>
       </Section>
       <FAQSection faqs={faqs} title="AI-Fluent VA FAQs" tone="white" schema />
-      <Section tone="pale" className="!py-12"><p className="text-center text-lg">Popular with <Link href="/services/administrative-support/" className="font-semibold text-teal underline">admin</Link>, <Link href="/services/customer-support/" className="font-semibold text-teal underline">customer support</Link>, <Link href="/services/data-entry-research/" className="font-semibold text-teal underline">research</Link> and <Link href="/services/content-writing/" className="font-semibold text-teal underline">content</Link> work.</p></Section>
-      <CTABand title="Meet an Assistant Who Already Knows the Tools" description="Tell us what you'd like to hand over. We'll match you within 48 hours." />
+      <Section tone="white" className="!pt-0"><p className="text-center text-lg">Popular with <Link href="/services/administrative-support/" className="font-semibold text-teal underline">admin</Link>, <Link href="/services/customer-support/" className="font-semibold text-teal underline">customer support</Link>, <Link href="/services/data-entry-research/" className="font-semibold text-teal underline">research</Link> and <Link href="/services/content-writing/" className="font-semibold text-teal underline">content</Link> work.</p></Section>
+      <CTABand title="Meet an Assistant Who Already Knows the Tools" description="Tap the jobs you'd like to hand over. We'll match you within 48 hours." />
       <JsonLd data={serviceSchema({ name: "AI-fluent virtual assistants", description, path: "/ai-fluent-virtual-assistants/", serviceType: "Virtual assistant services" })} />
     </>
   );

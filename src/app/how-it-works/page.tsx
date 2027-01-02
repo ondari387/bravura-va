@@ -65,7 +65,7 @@ export default function HowItWorksPage() {
           ))}
         </div>
       </Section>
-      <FAQSection faqs={[...faqGroups[5].faqs, ...faqGroups[2].faqs.slice(0, 2)]} tone="pale" />
+      <FAQSection faqs={[...faqGroups[5].faqs, ...faqGroups[2].faqs.slice(0, 2)]} tone="off" />
       <CTABand />
     </>
   );

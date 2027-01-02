@@ -76,7 +76,7 @@ export function Header() {
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:z-[60] focus:rounded-full focus:bg-orange focus:px-4 focus:py-2 focus:font-bold focus:text-teal">Skip to content</a>
       <div className="hidden bg-teal text-white/85 lg:block">
         <div className="container-x flex h-9 items-center justify-between text-[13px]">
-          <p>Based in Nairobi, Kenya | Supporting businesses across the USA, UK, Australia &amp; Canada</p>
+          <p>Based in Nairobi, Kenya | Supporting businesses worldwide</p>
           <div className="flex items-center gap-5">
             <a href={site.phoneHref} className="flex items-center gap-1.5 hover:text-aqua"><Icon name="phone" className="h-3.5 w-3.5" />{site.phone}</a>
             <a href={site.emailHref} className="flex items-center gap-1.5 hover:text-aqua"><Icon name="mail" className="h-3.5 w-3.5" />{site.email}</a>

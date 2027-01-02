@@ -3,7 +3,6 @@ import { PageHero } from "@/components/sections/PageHero";
 import { Section, SectionHeading } from "@/components/ui/Section";
 import { ServiceFilter } from "@/components/sections/ServiceFilter";
 import { HowItWorks } from "@/components/sections/HowItWorks";
-import { TaskChecklist } from "@/components/sections/TaskChecklist";
 import { CTABand } from "@/components/sections/CTABand";
 import { FAQSection } from "@/components/sections/FAQSection";
 import { faqGroups } from "@/content/faqs";
@@ -33,7 +32,6 @@ export default function ServicesPage() {
         <SectionHeading eyebrow="Find the right support" title="Browse Services by Category" description="Filter by the type of work you'd like to hand over, or search for a specific task." />
         <div className="mt-12"><ServiceFilter /></div>
       </Section>
-      <TaskChecklist />
       <HowItWorks tone="white" />
       <FAQSection faqs={[...faqGroups[0].faqs, faqGroups[3].faqs[1]]} />
       <CTABand />

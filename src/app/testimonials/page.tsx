@@ -40,7 +40,7 @@ export default function TestimonialsPage() {
           ))}
         </div>
       </Section>
-      <CTABand title="Ready to Hand Something Over?" description="Tell us what's taking up your week and we'll match you with an assistant within 48 hours." />
+      <CTABand />
     </>
   );
 }
