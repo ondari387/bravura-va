@@ -20,7 +20,7 @@ export function HomeHero() {
         <div className="lg:max-w-[460px] xl:max-w-[620px]">
           <h1 className="font-heading font-extrabold tracking-tight text-white">
             <span className="block text-[clamp(1.5rem,8.3vw,2.1rem)] leading-[1.1] text-balance sm:text-5xl lg:text-[2.6rem] lg:leading-[1.08] xl:text-[3.4rem]">Hire a Virtual Assistant You Can Rely On</span>{" "}
-            <span className="mt-1 block whitespace-nowrap sm:mt-2 text-[clamp(2.25rem,12.5vw,3rem)] font-black leading-none text-orange sm:text-[4.25rem] lg:text-[3.75rem] xl:text-[5rem]">in 48 Hours</span>
+            <span className="mt-2 block w-fit whitespace-nowrap bg-aqua px-[0.1em] pb-[0.1em] pt-[0.04em] text-[clamp(2.5rem,14vw,3.4rem)] font-black leading-none text-teal sm:mt-3 sm:text-[5rem] lg:text-[4.5rem] xl:text-[6.25rem]">in 48 Hours</span>
           </h1>
           <p className="mt-3 max-w-[500px] leading-normal sm:mt-6 sm:text-lg sm:leading-relaxed text-aqua-pale lg:mt-7 lg:text-xl lg:leading-relaxed">University-educated, AI-fluent assistants in Kenya, supporting businesses worldwide. From $7 an hour.</p>
           <div className="mt-5 flex flex-col gap-2.5 sm:mt-8 sm:gap-3 sm:flex-row">
