@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
 import { useBooking } from "./Booking";
 import { site } from "@/lib/site";
 import { Icon } from "@/components/ui/Icon";
@@ -8,6 +9,7 @@ import { cn } from "@/lib/cn";
 /** Sticky booking bar for phones. Appears after the visitor scrolls past the hero. */
 export function MobileCTA() {
   const { open } = useBooking();
+  const pathname = usePathname();
   const [show, setShow] = useState(false);
   useEffect(() => {
     const on = () => setShow(window.scrollY > 500);
@@ -15,6 +17,8 @@ export function MobileCTA() {
     window.addEventListener("scroll", on, { passive: true });
     return () => window.removeEventListener("scroll", on);
   }, []);
+  // The Careers page is for applicants, not clients.
+  if (pathname?.startsWith("/careers")) return null;
   return (
     <>
       <div aria-hidden="true" className="h-[72px] md:hidden" />

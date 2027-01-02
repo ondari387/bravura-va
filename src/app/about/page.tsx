@@ -7,6 +7,7 @@ import { Icon, type IconName } from "@/components/ui/Icon";
 import { StatsStrip } from "@/components/sections/Results";
 import { ImpactBand } from "@/components/sections/ImpactBand";
 import { WorldMap } from "@/components/sections/International";
+import { HiringBand } from "@/components/sections/HiringBand";
 import { ContactSection } from "@/components/sections/ContactSection";
 import { publishedTeam } from "@/content/team";
 import { pageMeta } from "@/lib/seo";
@@ -122,6 +123,7 @@ export default function AboutPage() {
       <ImpactBand />
 
       <ContactSection />
+      <HiringBand />
     </>
   );
 }

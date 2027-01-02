@@ -74,6 +74,7 @@ content/blog/*.md       blog articles (Markdown + frontmatter)
 - `src/content/clients.ts`: client logos and case studies. Fill in `hoursSaved` when you have a real figure.
 - `src/content/testimonials.ts`: excerpts from real Google reviews. Add Tendaji VA testimonials with written permission.
 - `src/content/pricing.ts`: starting rate (US$7 an hour). `src/content/roi.ts`: savings calculator defaults.
+- `src/content/careers.ts`: set `hiring` to `false` to close applications. Also holds the application email template.
 - `src/content/tools.ts`: the moving tools strip.
 - `src/components/layout/LeadPopup.tsx`: pop-up timing and wording (`SHOW_AFTER_SECONDS`, `REPEAT_AFTER_SECONDS`).
 

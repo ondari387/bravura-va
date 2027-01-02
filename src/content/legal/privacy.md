@@ -14,6 +14,7 @@ Tendaji VA provides virtual assistant and remote business support services to bu
 
 - Name, business email address, phone number, company and country
 - The services you're interested in and any details you share in your message
+- If you apply to work with us: your CV, education, work experience and anything else you include in your application
 - Tasks you select in our "What can you delegate?" checklist
 
 **Information collected automatically**, such as basic technical data (browser type, pages visited and approximate location derived from IP address). Optional analytics cookies are only used if you consent, see our [Cookie Policy](/cookie-policy/).
@@ -24,6 +25,7 @@ Tendaji VA provides virtual assistant and remote business support services to bu
 
 - To respond to your enquiry and arrange consultations
 - To prepare proposals and provide our services
+- To consider you for work, if you apply to join our team
 - To send our newsletter, if you subscribe (you can unsubscribe at any time)
 - To maintain website security, prevent spam and improve our website
 - To comply with legal obligations

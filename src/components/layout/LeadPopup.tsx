@@ -26,7 +26,7 @@ const popupButton = "flex w-full items-center justify-center rounded-full bg-ora
 
 const DONE = "tva-lead-done";
 const CLOSED = "tva-lead-closed";
-const SKIP = ["/contact", "/book-a-call", "/privacy-policy", "/terms-of-service", "/cookie-policy", "/data-protection", "/compose"];
+const SKIP = ["/careers/", "/contact", "/book-a-call", "/privacy-policy", "/terms-of-service", "/cookie-policy", "/data-protection", "/compose"];
 
 export function LeadPopup() {
   const pathname = usePathname() || "/";

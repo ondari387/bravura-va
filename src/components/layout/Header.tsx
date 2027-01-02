@@ -16,6 +16,7 @@ const companyLinks: { href: string; label: string; desc: string; icon: IconName 
   { href: "/why-tendaji-va/", label: "Why Tendaji VA", desc: "What makes our support different", icon: "star" },
   { href: "/ai-fluent-virtual-assistants/", label: "AI-Fluent VAs", desc: "Assistants who use AI well", icon: "brain" },
   { href: "/our-impact/", label: "Our Impact", desc: "What your delegated task makes possible", icon: "heartHandshake" },
+  { href: "/careers/", label: "Careers", desc: "Work with us as a virtual assistant", icon: "briefcase" },
   { href: "/case-studies/", label: "Case Studies", desc: "Real work for real businesses", icon: "chart" },
   { href: "/testimonials/", label: "Testimonials", desc: "Genuine client reviews", icon: "quote" },
   { href: "/faq/", label: "FAQ", desc: "Answers before you delegate", icon: "info" },
