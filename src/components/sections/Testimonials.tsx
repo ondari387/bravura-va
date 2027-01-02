@@ -1,43 +1,44 @@
-import { publishedTestimonials } from "@/content/testimonials";
-import { trustPoints } from "@/content/shared";
-import { Section, SectionHeading } from "@/components/ui/Section";
+import { googleReviewsUrl, publishedTestimonials, type Testimonial } from "@/content/testimonials";
+import { Section } from "@/components/ui/Section";
 import { Icon } from "@/components/ui/Icon";
-import { TestimonialCarousel } from "./TestimonialCarousel";
-import { ButtonLink } from "@/components/ui/Button";
 
-/**
- * Shows verified testimonials when available. Until then, shows a credible,
- * process-focused trust section: never placeholder reviews.
- */
-export function Testimonials({ tone = "white" }: { tone?: "white" | "off" | "pale" }) {
-  if (publishedTestimonials.length > 0) {
-    return (
-      <Section tone={tone}>
-        <SectionHeading eyebrow="Client experiences" title="What Clients Say About Our Team" description="Google reviews of Bravura, our design and development company. The same people support Tendaji VA clients." />
-        <div className="mt-16"><TestimonialCarousel items={publishedTestimonials} /></div>
-      </Section>
-    );
-  }
+function Person({ t, light }: { t: Testimonial; light?: boolean }) {
+  return (
+    <figcaption className="mt-5">
+      <span className={`block font-heading font-extrabold ${light ? "text-white" : "text-ink"}`}>{t.name}</span>
+      <span className={`text-sm ${light ? "text-white/75" : "text-ink-muted"}`}>{t.role}</span>
+    </figcaption>
+  );
+}
+
+/** One lead quote beside a short ruled list. `all` shows every review (testimonials page). */
+export function Testimonials({ tone = "white", all = false }: { tone?: "white" | "off" | "pale"; all?: boolean }) {
+  const [lead, ...others] = publishedTestimonials;
+  if (!lead) return null;
+  const rest = all ? others : others.slice(0, 3);
   return (
     <Section tone={tone}>
-      <SectionHeading
-        eyebrow="Client experiences"
-        title="The Right Support Makes a Real Difference."
-        description="We're a new company, so rather than show you borrowed or invented reviews, here's exactly what you can expect when you work with us. Verified client stories will appear here as our first clients share them."
-      />
-      <div className="mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-        {trustPoints.map((t) => (
-          <div key={t.title} className="relative rounded-3xl bg-white p-8 shadow-card ring-1 ring-teal/5">
-            <span className="grid h-12 w-12 place-items-center rounded-2xl bg-aqua-pale text-teal"><Icon name={t.icon} className="h-6 w-6" /></span>
-            <h3 className="mt-5 text-lg font-extrabold">{t.title}</h3>
-            <p className="mt-2 leading-relaxed text-ink-muted">{t.text}</p>
-          </div>
-        ))}
+      <h2 className="h-section max-w-2xl">What It&apos;s Like to Work With Us</h2>
+      <div className="mt-10 grid gap-10 lg:grid-cols-[1fr_1fr] lg:gap-16">
+        <figure className="flex flex-col justify-between self-start rounded-5xl bg-teal p-8 text-white sm:p-12 lg:sticky lg:top-28">
+          <blockquote className="font-heading text-2xl font-bold leading-snug sm:text-3xl sm:leading-snug">&ldquo;{lead.quote}&rdquo;</blockquote>
+          <div className="mt-4"><Person t={lead} light /></div>
+        </figure>
+        <ul className="divide-y divide-teal/10 border-y border-teal/10">
+          {rest.map((t) => (
+            <li key={t.name}>
+              <figure className="py-7">
+                <blockquote className="text-lg leading-relaxed text-ink sm:text-xl">&ldquo;{t.quote}&rdquo;</blockquote>
+                <Person t={t} />
+              </figure>
+            </li>
+          ))}
+        </ul>
       </div>
-      <div className="mt-10 flex flex-col items-center gap-3 text-center">
-        <p className="text-ink-muted">Want to see how support could look for your business?</p>
-        <ButtonLink href="/case-studies/" variant="secondary" arrow>See Our Case Studies</ButtonLink>
-      </div>
+      <p className="mt-8 flex flex-wrap items-center gap-x-3 gap-y-2 text-ink-muted">
+        <span className="flex gap-0.5" role="img" aria-label="5 out of 5 stars">{[0, 1, 2, 3, 4].map((i) => <Icon key={i} name="star" className="h-4 w-4 fill-orange text-orange" />)}</span>
+        <span>Excerpts from Google reviews of our design and development team, listed there as Bravura. <a href={googleReviewsUrl} target="_blank" rel="noopener noreferrer" className="font-semibold text-teal underline underline-offset-2">Read them on Google</a></span>
+      </p>
     </Section>
   );
 }

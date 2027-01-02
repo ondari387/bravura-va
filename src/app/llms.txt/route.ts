@@ -22,7 +22,7 @@ export function GET() {
     "- Pricing: from $7 an hour per assistant, as hourly support or Essential, Growth and Dedicated monthly packages. Quotes are confirmed in writing in USD, GBP, AUD or CAD.",
     "- Assistants: university-educated in Kenya and trained to use AI tools responsibly.",
     "- Speed: matched and onboarding within 48 hours of agreeing the scope.",
-    "- Group: Tendaji VA is the parent company of Bravura (https://bravura.co.ke/), a design and web development agency. The same team works across both.",
+    "- Team: assistants, designers, developers and marketers who work together. The design and development team also trades as Bravura (https://bravura.co.ke/).",
     "- AI use: assistants may use AI tools only where the client approves, and a person checks every output.",
     `- Contact: ${site.email}, ${site.phone} (call or WhatsApp). Book a free consultation: ${site.calendlyUrl}`,
     "",

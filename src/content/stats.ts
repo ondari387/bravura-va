@@ -8,9 +8,9 @@ import type { IconName } from "@/components/ui/Icon";
 export type Stat = { id: string; value: string | null; label: string; text: string; icon: IconName };
 
 export const stats: Stat[] = [
-  { id: "businesses", value: "30+", label: "Businesses supported", text: "Brands our team has worked with, including through Bravura, our design and development company.", icon: "building" },
+  { id: "businesses", value: "30+", label: "Businesses supported", text: "Brands our assistants, designers and developers have worked with.", icon: "building" },
   { id: "countries", value: "8", label: "Countries we serve", text: "The USA, UK, Canada, Australia, New Zealand, Ireland, the UAE and Kenya.", icon: "globe" },
-  { id: "rating", value: "5.0", label: "Average Google rating", text: "From 7 Google reviews of Bravura, our design and development company (checked November 2026).", icon: "star" },
+  { id: "rating", value: "5.0", label: "Average Google rating", text: "From 7 Google reviews of our design and development team (checked November 2026).", icon: "star" },
   { id: "match", value: "48h", label: "To match and onboard", text: "Your assistant is matched and onboarding starts within 48 hours of agreeing your scope.", icon: "zap" },
   // Supplied by the owner, 2 January 2027 ("close to 15").
   { id: "specialists", value: "~15", label: "Specialists on our team", text: "University-educated professionals in Kenya.", icon: "users" },

@@ -5,7 +5,6 @@ import { Icon } from "@/components/ui/Icon";
 import { StatsStrip } from "@/components/sections/Results";
 import { WhyChoose } from "@/components/sections/WhyChoose";
 import { BusinessValue } from "@/components/sections/BusinessValue";
-import { HumanAI } from "@/components/sections/HumanAI";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { CTABand } from "@/components/sections/CTABand";
 import { pageMeta } from "@/lib/seo";
@@ -42,6 +41,7 @@ export default function WhyPage() {
       />
       <WhyChoose cta={false} />
       <StatsStrip />
+      <Testimonials tone="off" />
       <Section tone="teal" className="border-t border-white/10">
         <div className="grid gap-12 lg:grid-cols-2">
           <div>
@@ -66,8 +66,6 @@ export default function WhyPage() {
         </div>
       </Section>
       <BusinessValue />
-      <HumanAI />
-      <Testimonials tone="off" />
       <Section tone="white">
         <SectionHeading eyebrow="Transparency" title="Where We're Based, and Where We're Not" description="Tendaji VA is headquartered in Nairobi, Kenya. We support businesses in the United States, United Kingdom, Australia and Canada remotely and do not have offices in those countries. We'd rather you know exactly who you're working with from day one." />
       </Section>

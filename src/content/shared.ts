@@ -1,23 +1,5 @@
 import type { IconName } from "@/components/ui/Icon";
 
-export const problems: { title: string; text: string; icon: IconName }[] = [
-  { title: "Overloaded inboxes", text: "Important messages get buried under newsletters, notifications and routine requests.", icon: "inbox" },
-  { title: "Missed customer enquiries", text: "Questions wait hours or days for a reply, and some customers simply move on.", icon: "alert" },
-  { title: "Scheduling conflicts", text: "Back-and-forth emails, double bookings and meetings that eat the whole day.", icon: "calendar" },
-  { title: "Out-of-date CRM records", text: "Notes never get logged, so pipeline reports stop telling the truth.", icon: "database" },
-  { title: "Delayed follow-ups", text: "Quotes, proposals and invoices go unchased while you deal with today's fires.", icon: "repeat" },
-  { title: "Repetitive store admin", text: "Product listings, order checks and returns take hours every week.", icon: "cart" },
-  { title: "Admin backlogs", text: "Filing, data entry and paperwork pile up until a weekend disappears.", icon: "hourglass" },
-  { title: "No time to grow", text: "Strategy, sales and customers get whatever time is left over, which is rarely enough.", icon: "timerOff" },
-];
-
-export const humanAiCards: { title: string; text: string; icon: IconName }[] = [
-  { title: "Real Conversations", text: "Customers sometimes need a thoughtful, personalized response, not another automated message.", icon: "chat" },
-  { title: "Human Judgment", text: "When priorities change or situations become complicated, human understanding and appropriate escalation matter.", icon: "brain" },
-  { title: "Follow-Through", text: "Generating a response is one thing. Making sure the issue is resolved is another.", icon: "checkCircle" },
-  { title: "Smarter Workflows", text: "We support efficient ways of working, including suitable AI tools where approved and appropriate.", icon: "workflow" },
-];
-
 export const whyBenefits: { title: string; text: string; icon: IconName }[] = [
   { title: "Human-led support", text: "Real people who understand context, notice when something looks wrong and take responsibility for finishing the job.", icon: "heartHandshake" },
   { title: "Flexible arrangements", text: "Hourly help, a monthly package or a dedicated assistant. Support is reviewed as your workload changes.", icon: "shuffle" },

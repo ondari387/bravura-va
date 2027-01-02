@@ -20,6 +20,7 @@ export async function supabaseInsert(table: string, row: Record<string, unknown>
     },
     body: JSON.stringify(row),
     cache: "no-store",
+    signal: AbortSignal.timeout(8000),
   });
   if (!res.ok) {
     const detail = await res.text().catch(() => "");

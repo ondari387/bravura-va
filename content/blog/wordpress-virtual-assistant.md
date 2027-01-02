@@ -24,7 +24,7 @@ Many small business websites run on WordPress. Once the site is built, it still 
 | A new theme, custom feature or redesign | Developer or web agency |
 | A hacked site | Security specialist or host |
 
-If a job turns out to need a developer, [Bravura](https://bravura.co.ke/), our design and development company, builds websites, so you don't have to start a new search.
+If a job turns out to need a developer, our own developers build websites, so you don't have to start a new search.
 
 ## Weekly and monthly upkeep
 
