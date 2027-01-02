@@ -1,4 +1,5 @@
 import type { Config } from "tailwindcss";
+import plugin from "tailwindcss/plugin";
 
 // STRICT BRAND PALETTE — do not add colours outside this list.
 const config: Config = {
@@ -38,6 +39,9 @@ const config: Config = {
       animation: { "fade-up": "fade-up .7s ease both", float: "float 6s ease-in-out infinite" },
     },
   },
-  plugins: [],
+  plugins: [
+    // Small phones such as the iPhone SE, where the browser leaves under 600px of height.
+    plugin(({ addVariant }) => addVariant("short-phone", "@media (max-width: 639px) and (max-height: 600px)")),
+  ],
 };
 export default config;
