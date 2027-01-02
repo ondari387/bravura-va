@@ -19,7 +19,7 @@ const servicesCol = [
 ];
 const exploreCol = [
   ["About Us", "/about/"], ["Why Tendaji VA", "/why-tendaji-va/"], ["Industries", "/industries/"], ["How It Works", "/how-it-works/"], ["Pricing", "/pricing/"], ["Book a Consultation", "/book-a-call/"],
-  ["Savings Calculator", "/virtual-assistant-savings-calculator/"], ["AI-Fluent VAs", "/ai-fluent-virtual-assistants/"], ["Human + AI Support", "/human-ai-virtual-assistants/"], ["Our Impact", "/our-impact/"],
+  ["Savings Calculator", "/virtual-assistant-savings-calculator/"], ["AI-Fluent VAs", "/ai-fluent-virtual-assistants/"], ["Human + AI Support", "/human-ai-virtual-assistants/"], ["Our Impact", "/our-impact/"], ["Careers", "/careers/"],
   ["Case Studies", "/case-studies/"], ["Testimonials", "/testimonials/"], ["Blog", "/blog/"], ["Contact", "/contact/"],
 ];
 const marketsCol = [

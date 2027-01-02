@@ -13,6 +13,7 @@ import { Testimonials } from "@/components/sections/Testimonials";
 import { HumanAI } from "@/components/sections/HumanAI";
 import { ImpactBand } from "@/components/sections/ImpactBand";
 import { FAQSection } from "@/components/sections/FAQSection";
+import { HiringBand } from "@/components/sections/HiringBand";
 import { ContactSection } from "@/components/sections/ContactSection";
 import { Section, SectionHeading } from "@/components/ui/Section";
 import { homeFaqs } from "@/content/faqs";
@@ -54,6 +55,7 @@ export default function HomePage() {
       <Directory />
       <ImpactBand />
       <ContactSection />
+      <HiringBand />
     </>
   );
 }

@@ -35,6 +35,7 @@ export function GET() {
     `- [How it works](${u("/how-it-works/")}): consultation, scoping, matching and onboarding`,
     `- [Why Tendaji VA](${u("/why-tendaji-va/")}): how the service differs from freelancers and in-house hiring`,
     `- [FAQ](${u("/faq/")}): answers about time zones, confidentiality, pricing and AI use`,
+    `- [Careers](${u("/careers/")}): virtual assistant jobs in Kenya and how to apply`,
     `- [Contact](${u("/contact/")})`,
     "",
     "## Case studies",
