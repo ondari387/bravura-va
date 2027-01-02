@@ -5,7 +5,6 @@ import { Icon } from "@/components/ui/Icon";
 import { FAQSection } from "./FAQSection";
 import { ContactSection } from "./ContactSection";
 import { HowItWorks } from "./HowItWorks";
-import { WhyChoose } from "./WhyChoose";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { serviceBySlug } from "@/content/catalog";
 import type { LocationPage } from "@/content/locations";
@@ -154,7 +153,6 @@ export function LocationTemplate({ page, crumbs, path, children }: { page: Locat
         </Section>
       )}
 
-      <WhyChoose cta={false} tone="off" />
       <HowItWorks tone="white" />
       <FAQSection faqs={page.faqs} title={`${page.name} FAQs`} tone="white" />
       <ContactSection title={`Tell Us About Your ${page.name} Business`} />

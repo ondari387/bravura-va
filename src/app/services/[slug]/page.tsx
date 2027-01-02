@@ -7,7 +7,6 @@ import { serviceBySlug, serviceCategories, markets, industries } from "@/content
 import { industryContent } from "@/content/industries";
 import { getAllPosts } from "@/lib/blog";
 import { PostCard } from "@/components/sections/BlogPreview";
-import { CTABand } from "@/components/sections/CTABand";
 import { serviceH1 } from "@/content/headings";
 import { img } from "@/content/images";
 import { PageHero } from "@/components/sections/PageHero";
@@ -92,6 +91,33 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         </div>
       </Section>
 
+      {/* Pricing enquiry + countries */}
+      <Section tone="white">
+        <div className="grid gap-6 lg:grid-cols-2">
+          <div className="rounded-[2rem] bg-teal p-8 text-white sm:p-10">
+            <p className="eyebrow text-white">Pricing</p>
+            <h2 className="mt-3 font-heading text-2xl font-extrabold text-white sm:text-3xl">From $7 an hour, per assistant</h2>
+            <p className="mt-3 text-white/75">The cost of {meta.name.toLowerCase()} depends on hours, complexity and the working-hour overlap you need. Tell us about your workload and we&apos;ll send a clear written quote in US dollars, pounds, Australian or Canadian dollars.</p>
+            <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+              <Link href={`/pricing/?plan=growth#quote`} className="inline-flex items-center justify-center rounded-full bg-orange px-6 py-3.5 font-heading text-[15px] font-bold text-teal hover:bg-aqua">Request a Quote</Link>
+              <Link href="/pricing/" className="inline-flex items-center justify-center rounded-full px-6 py-3.5 font-heading text-[15px] font-bold text-white ring-1 ring-white/40 hover:bg-white hover:text-teal">How Pricing Works</Link>
+            </div>
+          </div>
+          <div className="rounded-[2rem] bg-offwhite p-8 sm:p-10">
+            <p className="eyebrow">Where we support</p>
+            <h2 className="mt-3 font-heading text-2xl font-extrabold sm:text-3xl">{meta.name} for international businesses</h2>
+            <ul className="mt-6 grid gap-3 sm:grid-cols-2">
+              {markets.map((m) => (
+                <li key={m.slug}><Link href={m.href} className="flex items-center justify-between rounded-2xl bg-white px-4 py-3 font-semibold text-ink shadow-card hover:text-teal">{m.name}<Icon name="arrowRight" className="h-4 w-4" /></Link></li>
+              ))}
+            </ul>
+            {relatedIndustries.length > 0 && (
+              <p className="mt-6 text-sm text-ink-muted">Popular with: {relatedIndustries.map((i, k) => <span key={i.slug}><Link href={`/industries/${i.slug}/`} className="font-semibold text-teal underline">{i.name}</Link>{k < relatedIndustries.length - 1 ? ", " : ""}</span>)}</p>
+            )}
+          </div>
+        </div>
+      </Section>
+
       {/* Audience + benefits */}
       <Section tone="white">
         <div className="grid gap-14 lg:grid-cols-2">
@@ -166,6 +192,8 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         </div>
       </Section>
 
+      <HowItWorks tone="off" cta={false} />
+
       {/* Human + AI */}
       <Section tone="teal">
         <div className="grid items-center gap-10 lg:grid-cols-[0.8fr_1.2fr]">
@@ -176,35 +204,6 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           <div>
             <p className="text-lg leading-relaxed text-white/80">{s.humanAi}</p>
             <Link href="/human-ai-virtual-assistants/" className="mt-6 inline-flex items-center gap-2 font-heading font-bold text-aqua hover:underline">How we use AI responsibly <Icon name="arrowRight" className="h-4 w-4" /></Link>
-          </div>
-        </div>
-      </Section>
-
-      <HowItWorks tone="off" cta={false} />
-
-      {/* Pricing enquiry + countries */}
-      <Section tone="white">
-        <div className="grid gap-6 lg:grid-cols-2">
-          <div className="rounded-[2rem] bg-teal p-8 text-white sm:p-10">
-            <p className="eyebrow text-white">Pricing</p>
-            <h2 className="mt-3 font-heading text-2xl font-extrabold text-white sm:text-3xl">Hourly or monthly. Quoted in your currency.</h2>
-            <p className="mt-3 text-white/75">The cost of {meta.name.toLowerCase()} depends on hours, complexity and the working-hour overlap you need. Tell us about your workload and we&apos;ll send a clear written quote in US dollars, pounds, Australian or Canadian dollars.</p>
-            <div className="mt-6 flex flex-col gap-3 sm:flex-row">
-              <Link href={`/pricing/?plan=growth#quote`} className="inline-flex items-center justify-center rounded-full bg-orange px-6 py-3.5 font-heading text-[15px] font-bold text-teal hover:bg-aqua">Request a Quote</Link>
-              <Link href="/pricing/" className="inline-flex items-center justify-center rounded-full px-6 py-3.5 font-heading text-[15px] font-bold text-white ring-1 ring-white/40 hover:bg-white hover:text-teal">How Pricing Works</Link>
-            </div>
-          </div>
-          <div className="rounded-[2rem] bg-offwhite p-8 sm:p-10">
-            <p className="eyebrow">Where we support</p>
-            <h2 className="mt-3 font-heading text-2xl font-extrabold sm:text-3xl">{meta.name} for international businesses</h2>
-            <ul className="mt-6 grid gap-3 sm:grid-cols-2">
-              {markets.map((m) => (
-                <li key={m.slug}><Link href={m.href} className="flex items-center justify-between rounded-2xl bg-white px-4 py-3 font-semibold text-ink shadow-card hover:text-teal">{m.name}<Icon name="arrowRight" className="h-4 w-4" /></Link></li>
-              ))}
-            </ul>
-            {relatedIndustries.length > 0 && (
-              <p className="mt-6 text-sm text-ink-muted">Popular with: {relatedIndustries.map((i, k) => <span key={i.slug}><Link href={`/industries/${i.slug}/`} className="font-semibold text-teal underline">{i.name}</Link>{k < relatedIndustries.length - 1 ? ", " : ""}</span>)}</p>
-            )}
           </div>
         </div>
       </Section>
@@ -233,7 +232,6 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         </Section>
       )}
 
-      <CTABand />
       <ContactSection formType="service" defaultService={meta.name} title={`Ask About ${meta.name}`} />
       <JsonLd data={serviceSchema({ name: meta.name, description: s.metaDescription, path: `/services/${slug}/` })} />
     </>

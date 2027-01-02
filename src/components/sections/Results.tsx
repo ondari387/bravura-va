@@ -1,6 +1,5 @@
 import { publishedStats } from "@/content/stats";
 import { Section } from "@/components/ui/Section";
-import { ButtonLink } from "@/components/ui/Button";
 import { ClientLogos } from "./ClientLogos";
 
 const days = ["Mon", "Tue", "Wed", "Thu", "Fri"];
@@ -41,7 +40,6 @@ export function Results() {
       <div className="mt-10 rounded-5xl bg-offwhite p-8 sm:p-10">
         <ClientLogos />
       </div>
-      <div className="mt-8 text-center"><ButtonLink href="/case-studies/" variant="dark" arrow>See What We Did for Them</ButtonLink></div>
     </Section>
   );
 }
