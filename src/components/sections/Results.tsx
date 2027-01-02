@@ -51,7 +51,8 @@ export function Results() {
         ))}
       </dl>
 
-      <div className="mt-10 rounded-5xl bg-offwhite p-8 sm:p-10">
+      <div className="mt-10 rounded-[1.75rem] bg-offwhite p-4 sm:rounded-5xl sm:p-8">
+        <h3 className="mb-4 text-center text-lg font-extrabold sm:mb-6 sm:text-xl">Businesses We&apos;ve Worked With</h3>
         <ClientLogos />
       </div>
     </Section>
