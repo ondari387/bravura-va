@@ -7,6 +7,8 @@
 
 
 export const img = {
+  vaHomeOffice: { src: "/images/vaHomeOffice.jpg", alt: "Virtual assistant in headphones working at a laptop with a cup of coffee" },
+  vaHeadset: { src: "/images/vaHeadset.jpg", alt: "Smiling virtual assistant wearing a headset" },
   heroVA: { src: "/images/heroVA.jpg", alt: "Smiling virtual assistant with headphones working at a laptop" },
   womanOfficeLaptop: { src: "/images/womanOfficeLaptop.jpg", alt: "Professional woman working on a laptop in a modern office" },
   womanOfficeLaptop2: { src: "/images/womanOfficeLaptop2.jpg", alt: "Administrative professional reviewing work on her laptop" },

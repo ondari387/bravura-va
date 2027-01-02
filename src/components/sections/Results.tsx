@@ -1,33 +1,47 @@
+import Image from "next/image";
+import Link from "next/link";
+import { img } from "@/content/images";
 import { publishedStats } from "@/content/stats";
 import { Section } from "@/components/ui/Section";
+import { Icon, type IconName } from "@/components/ui/Icon";
 import { ClientLogos } from "./ClientLogos";
 
-const days = ["Mon", "Tue", "Wed", "Thu", "Fri"];
-/** A 40-hour week: about 15 hours handed over leaves 25, so the handed-over share starts at 62.5%. */
-const keptShare = 62.5;
+/** The everyday work clients hand over. Each row links to the matching service. */
+const handedOver: { task: string; detail: string; icon: IconName; href: string }[] = [
+  { task: "Inbox and calendar", detail: "Emails sorted, replies drafted, meetings booked", icon: "inbox", href: "/services/inbox-calendar-management/" },
+  { task: "Customer messages", detail: "Questions answered and enquiries followed up", icon: "chat", href: "/services/customer-support/" },
+  { task: "Data and paperwork", detail: "Records, spreadsheets and documents kept up to date", icon: "database", href: "/services/data-entry-research/" },
+  { task: "Website and content", detail: "Articles published, pages and prices updated", icon: "monitor", href: "/services/wordpress-virtual-assistant/" },
+];
 
-/** Homepage proof section: a working week, before and after delegating, then the supporting facts. */
+/** Homepage proof section: the time clients save, the work behind it, the supporting facts and client logos. */
 export function Results() {
   const facts = publishedStats.filter((s) => s.id !== "hours");
   return (
     <Section tone="white" id="results">
-      <div className="grid gap-6 lg:grid-cols-[1.2fr_0.8fr] lg:items-end lg:gap-16">
-        <h2 className="h-section">Our Clients Get About 15 Hours Back Every Week</h2>
-        <p className="lead">That&apos;s nearly two working days of email, admin and follow-ups that someone else now takes care of.</p>
+      <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
+        <div>
+          <h2 className="h-section">Get About 15 Hours Back Every Week</h2>
+          <p className="lead mt-5 max-w-lg">That&apos;s what we save a typical client. Your assistant takes on the everyday jobs, and you spend the time on customers, sales or going home earlier.</p>
+          <ul className="mt-6 divide-y divide-teal/10">
+          {handedOver.map((h) => (
+            <li key={h.href}>
+              <Link href={h.href} className="group flex items-center gap-5 py-4">
+                <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-aqua text-teal transition group-hover:bg-orange"><Icon name={h.icon} className="h-5 w-5" /></span>
+                <span className="min-w-0 flex-1"><span className="block font-heading text-lg font-extrabold">{h.task}</span><span className="text-ink-muted">{h.detail}</span></span>
+                <Icon name="arrowRight" className="h-5 w-5 shrink-0 text-teal transition group-hover:translate-x-1" />
+              </Link>
+            </li>
+          ))}
+          </ul>
+          <p className="mt-4 text-sm text-ink-muted">Hours saved are our own estimate, averaged across clients.</p>
+        </div>
+        <div className="relative order-first aspect-[4/3] overflow-hidden rounded-5xl lg:order-last lg:aspect-[4/5]">
+          <Image src={img.vaHomeOffice.src} alt={img.vaHomeOffice.alt} fill sizes="(min-width:1024px) 560px, 92vw" className="object-cover object-[46%_50%]" />
+        </div>
       </div>
 
-      <figure className="mt-10" aria-label="A 40-hour working week. About 25 hours stay with the client and about 15 hours, most of Thursday and all of Friday, are handed to their assistant.">
-        <div aria-hidden="true">
-          <div className="grid grid-cols-5 text-sm font-bold text-ink-muted">{days.map((d) => <span key={d} className="pb-2 pl-1">{d}</span>)}</div>
-          <div className="relative flex h-24 overflow-hidden rounded-3xl sm:h-28">
-            <div className="flex items-center bg-aqua-pale px-4 sm:px-7" style={{ width: `${keptShare}%` }}><span className="font-heading text-base font-extrabold leading-tight text-ink sm:text-2xl">Work only you can do</span></div>
-            <div className="flex flex-1 items-center bg-orange px-4 sm:px-7"><span className="font-heading text-base font-extrabold leading-tight text-teal sm:text-2xl">Handed to your VA</span></div>
-          </div>
-        </div>
-        <figcaption className="mt-3 text-sm text-ink-muted">Based on a 40-hour week and our own estimate of the average time saved per client.</figcaption>
-      </figure>
-
-      <dl className="mt-12 grid grid-cols-2 gap-x-6 border-t border-teal/15 lg:grid-cols-5">
+      <dl className="mt-14 grid grid-cols-2 gap-x-6 border-t border-teal/15 lg:grid-cols-5">
         {facts.map((s) => (
           <div key={s.id} className="flex flex-col border-b border-teal/15 py-6 last:col-span-2 lg:border-b-0 lg:last:col-span-1">
             <dt className="order-2 mt-1 font-heading font-extrabold">{s.label}</dt>
