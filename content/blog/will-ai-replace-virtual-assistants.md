@@ -3,6 +3,7 @@ title: "Will AI Replace Virtual Assistants?"
 description: "Will AI replace virtual assistants? What AI tools already do well, where human assistants still add value, and how the VA role is changing."
 category: "AI & Human Support"
 date: 2026-10-23
+updated: 2027-01-02
 image: womanHeadsetDesk
 featured: true
 keywords: ["will AI replace virtual assistants", "AI vs virtual assistant", "future of virtual assistants", "human virtual assistant"]
@@ -27,7 +28,7 @@ It would be a mistake to underestimate AI. Modern tools are genuinely useful for
 
 If a task is repetitive, well-defined and low-risk, there's a good chance AI or automation can help with it, sometimes completely.
 
-## Where AI still falls short
+## Things AI cannot replace in a virtual assistant
 
 At the same time, AI has real limitations that matter in business.
 

@@ -3,7 +3,7 @@ import type { ServiceContent } from "./types";
 export const operationsServices: ServiceContent[] = [
   {
     slug: "ecommerce-virtual-assistant",
-    metaTitle: "Shopify Virtual Assistant & E-commerce VA Services | Tendaji VA",
+    metaTitle: "Shopify Virtual Assistant Services From $7/hr",
     metaDescription: "Shopify and e-commerce virtual assistants for product listings, order admin, customer enquiries, returns and inventory updates. Human-led, from Nairobi.",
     hero: {
       eyebrow: "E-commerce & Shopify Virtual Assistant",

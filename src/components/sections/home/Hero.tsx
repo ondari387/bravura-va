@@ -15,14 +15,14 @@ export function HomeHero() {
             <span className="relative text-teal">Reliable Virtual Assistants<svg aria-hidden="true" viewBox="0 0 300 16" className="absolute -bottom-1.5 left-0 h-2.5 w-full" preserveAspectRatio="none"><path d="M3 12C70 4 160 2 297 8" stroke="#FF981F" strokeWidth="6" strokeLinecap="round" fill="none" /></svg></span> for Businesses in the USA, UK, Australia &amp; Canada
           </h1>
           <p className="lead mt-7 max-w-xl">
-            Spend less time on admin and more time growing your business. Tendaji VA provides skilled, affordable, human-led virtual assistants from Nairobi, Kenya, helping businesses manage daily operations, customer support, scheduling and more.
+            Spend less time on admin and more time growing your business. Get a university-educated virtual assistant in Kenya from $7 an hour, matched and onboarding within 48 hours.
           </p>
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
             <BookCallButton source="home_hero">Book a Free Consultation</BookCallButton>
             <ButtonLink href="/pricing/#quote" variant="secondary">Request a Quote</ButtonLink>
           </div>
           <ul className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm font-semibold text-ink" aria-label="What to expect">
-            {["Human-led support", "Flexible working arrangements", "Agreed time-zone overlap"].map((t) => (
+            {["From $7 an hour", "Matched in 48 hours", "University-educated", "AI-fluent"].map((t) => (
               <li key={t} className="flex items-center gap-1.5"><Icon name="checkCircle" className="h-4 w-4 text-teal" />{t}</li>
             ))}
           </ul>

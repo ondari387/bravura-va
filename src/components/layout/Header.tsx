@@ -14,9 +14,10 @@ type Menu = "services" | "industries" | "company" | null;
 const companyLinks: { href: string; label: string; desc: string; icon: IconName }[] = [
   { href: "/about/", label: "About Us", desc: "Who we are and why we exist", icon: "users" },
   { href: "/why-tendaji-va/", label: "Why Tendaji VA", desc: "What makes our support different", icon: "star" },
-  { href: "/human-ai-virtual-assistants/", label: "Human + AI Support", desc: "Human judgment, smarter workflows", icon: "brain" },
-  { href: "/case-studies/", label: "Case Studies", desc: "Illustrative use cases", icon: "chart" },
-  { href: "/testimonials/", label: "Testimonials", desc: "Verified client experiences", icon: "quote" },
+  { href: "/ai-fluent-virtual-assistants/", label: "AI-Fluent VAs", desc: "Assistants who use AI well", icon: "brain" },
+  { href: "/our-impact/", label: "Our Impact", desc: "What your delegated task makes possible", icon: "heartHandshake" },
+  { href: "/case-studies/", label: "Case Studies", desc: "Real work for real businesses", icon: "chart" },
+  { href: "/testimonials/", label: "Testimonials", desc: "Genuine client reviews", icon: "quote" },
   { href: "/faq/", label: "FAQ", desc: "Answers before you delegate", icon: "info" },
 ];
 const marketLinks = [

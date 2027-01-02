@@ -1,10 +1,11 @@
 ---
-title: "Social Media Virtual Assistant: What They Do and How to Brief One"
-description: "What a social media virtual assistant handles day to day, from scheduling and community replies to repurposing content and reporting, and how to brief one so posts sound like you."
+title: "Social Media Virtual Assistant: What Do They Do?"
+description: "What does a social media virtual assistant do? See daily tasks by platform, how they differ from a social media manager, what they cost and how to brief one."
 category: "Hiring Guides"
 date: 2026-12-08
+updated: 2027-01-02
 image: womanSmiling
-keywords: ["social media virtual assistant", "social media assistant for small business", "virtual assistant social media management", "outsource social media posting", "content repurposing assistant"]
+keywords: ["social media virtual assistant", "virtual assistant social media", "what does a social media virtual assistant do", "social media VA", "instagram virtual assistant responsibilities"]
 related: ["how-marketing-agencies-can-scale-with-remote-assistants", "wordpress-virtual-assistant", "tasks-small-business-owners-can-delegate-to-virtual-assistants"]
 cta: "Want to post consistently without doing it all yourself? Let's talk about social media support."
 ---
@@ -13,7 +14,7 @@ cta: "Want to post consistently without doing it all yourself? Let's talk about 
 
 Most small businesses know social media matters. The problem is consistency. Posting stops in busy weeks, comments go unanswered and good content sits unused. A social media virtual assistant fixes the consistency problem.
 
-## What a social media virtual assistant does
+## What does a social media virtual assistant do?
 
 **Planning and scheduling**
 
@@ -38,6 +39,20 @@ Most small businesses know social media matters. The problem is consistency. Pos
 
 - Prepare a monthly summary: reach, engagement, top posts and inquiries
 - Suggest what to post more of, based on the numbers
+
+## What can a virtual assistant do on each platform?
+
+| Platform | Typical tasks |
+|---|---|
+| Instagram | Schedule posts, Reels and Stories, reply to comments and messages, keep highlights tidy |
+| Facebook | Post updates, answer page messages, look after groups and events |
+| LinkedIn | Format posts, reply to comments, keep the company page current |
+| TikTok | Trim clips, add captions, post and track what performs |
+| Pinterest | Create pins from your blog or products and keep boards organised |
+
+## Social media virtual assistant vs social media manager
+
+A **social media manager** sets the strategy: goals, audience, campaigns and budget. A **social media virtual assistant** carries it out: scheduling, replies, simple graphics and reports. If you already know what you want to say and just need it done every week, an assistant is usually enough.
 
 ## How to brief your assistant
 
@@ -66,6 +81,10 @@ Add the assistant through each platform's business tools, such as Meta Business 
 ### Can a social media virtual assistant run paid ads?
 
 They can prepare ad creative, upload approved campaigns and report results, but budgets and strategy should stay with you or a specialist.
+
+### How much does a social media virtual assistant cost?
+
+Tendaji VA assistants start from $7 an hour. Design-heavy or video work can cost more. We confirm your price in writing first.
 
 ### How many posts a week should I start with?
 

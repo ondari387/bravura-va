@@ -1,5 +1,11 @@
 import type { Metadata } from "next";
 import { HomeHero } from "@/components/sections/home/Hero";
+import { ToolsMarquee } from "@/components/sections/ToolsMarquee";
+import { Results } from "@/components/sections/Results";
+import { SavingsCalculator } from "@/components/sections/SavingsCalculator";
+import { CaseStudyCards } from "@/components/sections/CaseStudyCards";
+import { ImpactBand } from "@/components/sections/ImpactBand";
+import { clients } from "@/content/clients";
 import { Problems } from "@/components/sections/home/Problems";
 import { Delegate } from "@/components/sections/home/Delegate";
 import { HumanAI } from "@/components/sections/HumanAI";
@@ -22,8 +28,8 @@ import { getPostMetas } from "@/lib/blog";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
-  title: "Virtual Assistant Services for Small Businesses | Tendaji VA",
-  description: "Human-led virtual assistants from Nairobi, Kenya for admin, customer support and Shopify. Serving the USA, UK, Australia, Canada, Ireland, NZ and the UAE.",
+  title: "Virtual Assistant Services From $7 an Hour | Tendaji VA",
+  description: "University-educated virtual assistants in Kenya from $7 an hour, matched within 48 hours. Admin, customer support and Shopify help for US, UK and global teams.",
   path: "/",
 });
 
@@ -39,6 +45,8 @@ export default function HomePage() {
   return (
     <>
       <HomeHero />
+      <ToolsMarquee />
+      <Results />
       <Problems />
       <Delegate />
       <TaskChecklist />
@@ -50,13 +58,19 @@ export default function HomePage() {
       </Section>
       <HowItWorks tone="white" />
       <Section tone="pale" id="pricing">
-        <SectionHeading eyebrow="Pricing & support arrangements" title="Hourly Help or a Monthly Package. Your Choice." description="Every arrangement is quoted in writing before you commit, in US dollars, pounds, Australian or Canadian dollars." />
+        <SectionHeading eyebrow="Pricing & support arrangements" title="Virtual Assistants From $7 an Hour" description="Choose hourly help or a monthly package. Every arrangement is quoted in writing before you commit." />
         <div className="mt-14"><PricingCards /></div>
         <p className="mt-8 text-center text-ink-muted"><a href="/pricing/" className="font-semibold text-teal underline">How pricing works</a></p>
       </Section>
+      <SavingsCalculator />
       <International />
       <HumanAI />
+      <Section tone="off">
+        <SectionHeading title="How We've Helped Real Businesses" description="What was slowing them down, what our team took on and what changed." />
+        <div className="mt-12"><CaseStudyCards items={clients} /></div>
+      </Section>
       <Testimonials />
+      <ImpactBand />
       <Section tone="off">
         <SectionHeading eyebrow="Insights & resources" title="Smarter Ways to Run Your Business." />
         <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3">

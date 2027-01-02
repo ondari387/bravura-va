@@ -2,8 +2,8 @@ import type { IconName } from "@/components/ui/Icon";
 
 /**
  * PRICING CONFIGURATION
- * Prices are NOT confirmed yet, so every price below is `null`.
- * While a price is null the site shows "Request a Custom Quote" / "Request Hourly Rates" instead.
+ * Hourly support starts from US$7 per hour per assistant. Shown as "From US$7/hr".
+ * Monthly packages have no fixed price yet, so they show the hourly starting rate and a custom quote button.
  *
  * To publish prices: fill in the amounts per currency (numbers only, no symbols) and any confirmed details.
  * Prices are never converted automatically between currencies. Leave a currency null to hide it.
@@ -31,7 +31,7 @@ export const hourly: HourlyPlan = {
   description: "Flexible, task-based help for businesses with varying or occasional workloads.",
   icon: "clock3",
   useCases: ["One-off projects and clean-ups", "Overflow help in busy periods", "Testing delegation before committing", "Occasional specialist tasks"],
-  rate: { ...noPrices },
+  rate: { ...noPrices, USD: 7 },
   minimumHours: null,
   billing: null,
   howItWorks: ["You request tasks through an agreed channel", "Time is tracked against each task", "You receive a regular summary of hours and work completed", "Billing terms are confirmed in your proposal"],

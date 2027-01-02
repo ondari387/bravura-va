@@ -1,8 +1,11 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import { PageHero } from "@/components/sections/PageHero";
 import { Section, SectionHeading } from "@/components/ui/Section";
 import { Icon, type IconName } from "@/components/ui/Icon";
+import { StatsStrip } from "@/components/sections/Results";
+import { ImpactBand } from "@/components/sections/ImpactBand";
 import { HowItWorks } from "@/components/sections/HowItWorks";
 import { WorldMap } from "@/components/sections/International";
 import { CTABand } from "@/components/sections/CTABand";
@@ -45,7 +48,7 @@ export default function AboutPage() {
             <h2 className="h-section mt-4">A Remote Support Partner, Not Just Another Outsourcing Provider</h2>
             <div className="lead mt-6 space-y-4">
               <p>We provide professional, human-led virtual assistance across administration, customer service, sales support, operations, and creative and technical work. Our assistants work inside our clients&apos; tools as an extension of their teams.</p>
-              <p>We&apos;re a new company, and we&apos;re building it deliberately: clear scopes, careful matching, strong communication and honest expectations. We&apos;d rather earn your trust one well-handled task at a time than promise the world.</p>
+              <p>Tendaji VA is the parent company of <a href="https://bravura.co.ke/" target="_blank" rel="noopener" className="font-semibold text-teal underline">Bravura</a>, a design, branding and web development agency in Nairobi. The same people work across both, so your assistant can call on designers, developers and marketers when a task needs them. See what that team has done in our <Link href="/case-studies/" className="font-semibold text-teal underline">case studies</Link>.</p>
             </div>
           </div>
           <div>
@@ -60,9 +63,11 @@ export default function AboutPage() {
         </div>
       </Section>
 
-      <Section tone="teal">
+      <StatsStrip />
+
+      <Section tone="off">
         <div className="grid gap-6 md:grid-cols-2">
-          <div className="rounded-[2rem] bg-white/[0.06] p-8 ring-1 ring-white/10 sm:p-10">
+          <div className="rounded-[2rem] bg-teal p-8 sm:p-10">
             <span className="grid h-14 w-14 place-items-center rounded-2xl bg-aqua text-teal"><Icon name="target" className="h-7 w-7" /></span>
             <h2 className="mt-6 font-heading text-3xl font-extrabold text-white">Our Mission</h2>
             <p className="mt-4 text-lg leading-relaxed text-white/75">To help business owners delegate time-consuming administrative, customer service, operational, creative and technical tasks, so they can concentrate on revenue-generating activities, strategic decisions, customer relationships and growth.</p>
@@ -161,7 +166,7 @@ export default function AboutPage() {
       </Section>
 
       <Section tone="white">
-        <SectionHeading eyebrow="Our people" title="The People Behind the Support" description="Our assistants are Nairobi-based professionals selected for their communication skills, organization, reliability and genuine interest in helping businesses succeed." />
+        <SectionHeading eyebrow="Our people" title="The People Behind the Support" description="Our assistants are university-educated professionals in Kenya, selected for their communication skills, organization, reliability and genuine interest in helping businesses succeed." />
         {publishedTeam.length > 0 ? (
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {publishedTeam.map((m) => (
@@ -181,6 +186,7 @@ export default function AboutPage() {
         )}
       </Section>
 
+      <ImpactBand />
       <HowItWorks tone="pale" />
       <CTABand title="Let's Build Your Support Team Together." description="Tell us what's taking up your time and we'll show you what dependable remote support could look like for your business." />
       <ContactSection />

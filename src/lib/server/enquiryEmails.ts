@@ -17,7 +17,7 @@ type Rec = {
   budget?: string; contactMethod?: string; utm?: Record<string, string>;
 };
 
-const labels: Record<string, string> = { contact: "Contact form", quote: "Quote request", service: "Service enquiry", general: "General enquiry" };
+const labels: Record<string, string> = { contact: "Contact form", quote: "Quote request", service: "Service enquiry", general: "General enquiry", popup: "Pop-up lead" };
 
 export function notificationEmail(r: Rec) {
   const rows: [string, string][] = [
@@ -48,7 +48,7 @@ export function notificationEmail(r: Rec) {
 }
 
 export function autoReplyEmail(r: Rec) {
-  const first = r.name.split(" ")[0];
+  const first = r.formType === "popup" ? "there" : r.name.split(" ")[0]; // the pop-up doesn't ask for a name
   const subject = "Thanks for contacting Tendaji VA";
   const html = `
   <div style="font-family:Arial,sans-serif;color:#10152E;max-width:600px;line-height:1.6">

@@ -1,5 +1,5 @@
 ---
-title: "Virtual Assistants for Home Service Businesses"
+title: "Home Service Virtual Assistants: What to Delegate"
 description: "How plumbers, electricians, HVAC, cleaning and landscaping businesses use a virtual assistant for quotes, scheduling, invoicing, reviews and follow-ups while the team is on site."
 category: "Industry Guides"
 date: 2026-12-08

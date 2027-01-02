@@ -15,7 +15,9 @@ function priceLabel(table: Record<Currency, number | null>, cur: Currency, suffi
 }
 
 export function PricingCards({ detailed = false }: { detailed?: boolean }) {
-  const showCurrency = hasAnyPrice();
+  // Only offer currencies that have a published price.
+  const shown = currencies.filter((c) => hourly.rate[c.code] !== null || monthlyPackages.some((p) => p.price[c.code] !== null));
+  const showCurrency = hasAnyPrice() && shown.length > 1;
   const [cur, setCur] = useState<Currency>("USD");
   const cta = (id: string, label: string, variant: "primary" | "orange" | "secondary" = "primary") => (
     <Link href={`/pricing/?plan=${id}#quote`} onClick={() => track("pricing_enquiry", { plan: id })} className={cn("group w-full", buttonClass(variant))}>
@@ -27,7 +29,7 @@ export function PricingCards({ detailed = false }: { detailed?: boolean }) {
     <div>
       {showCurrency && (
         <div role="group" aria-label="Currency" className="mb-8 flex justify-center gap-2">
-          {currencies.map((c) => (
+          {shown.map((c) => (
             <button key={c.code} onClick={() => setCur(c.code)} aria-pressed={cur === c.code} className={cn("rounded-full px-4 py-2 text-sm font-semibold", cur === c.code ? "bg-teal text-white" : "bg-white text-ink ring-1 ring-teal/10")}>{c.code}</button>
           ))}
         </div>
@@ -49,9 +51,10 @@ export function PricingCards({ detailed = false }: { detailed?: boolean }) {
           ))}
         </ul>
         <div className="lg:w-56">
-          <p className="font-heading text-2xl font-extrabold">{hourlyPrice || "Rates on request"}</p>
+          <p className="font-heading text-2xl font-extrabold">{hourlyPrice ? `From ${hourlyPrice}` : "Rates on request"}</p>
+          {hourlyPrice && <p className="text-sm text-ink-muted">Per assistant</p>}
           {hourly.minimumHours && <p className="text-sm text-ink-muted">Minimum: {hourly.minimumHours}</p>}
-          <div className="mt-4">{cta("hourly", "Request Hourly Rates", "secondary")}</div>
+          <div className="mt-4">{cta("hourly", "Request Hourly Support", "secondary")}</div>
         </div>
       </div>
 
@@ -66,7 +69,7 @@ export function PricingCards({ detailed = false }: { detailed?: boolean }) {
               <span className={cn("mt-4 grid h-14 w-14 place-items-center rounded-2xl", p.featured ? "bg-aqua text-teal" : "bg-aqua-pale text-teal")}><Icon name={p.icon} className="h-6 w-6" /></span>
               <h3 className={cn("mt-5 text-2xl font-extrabold", p.featured && "text-white")}>{p.name}</h3>
               <p className={cn("mt-2 leading-relaxed", p.featured ? "text-white/75" : "text-ink-muted")}>{p.description}</p>
-              <p className={cn("mt-6 font-heading text-2xl font-extrabold", p.featured ? "text-white" : "text-ink")}>{price || "Custom quote"}</p>
+              <p className={cn("mt-6 font-heading text-2xl font-extrabold", p.featured ? "text-white" : "text-ink")}>{price || (hourlyPrice ? `From ${hourlyPrice}` : "Custom quote")}</p>
               <p className={cn("text-sm", p.featured ? "text-white/60" : "text-ink-muted")}>Scoped to your hours and tasks</p>
               {(detailed || details.length > 0) && (
                 <ul className="mt-6 space-y-3">
@@ -83,7 +86,7 @@ export function PricingCards({ detailed = false }: { detailed?: boolean }) {
           );
         })}
       </div>
-      {!showCurrency && <p className="mt-8 text-center text-sm text-ink-muted">We quote in US dollars, British pounds, Australian dollars or Canadian dollars. Prices are confirmed in writing before you commit.</p>}
+      {!showCurrency && <p className="mt-8 text-center text-sm text-ink-muted">Starting rate for general support. Specialist skills and live overlap can cost more. We can also quote in British pounds, Australian dollars or Canadian dollars, and prices are confirmed in writing before you commit.</p>}
     </div>
   );
 }

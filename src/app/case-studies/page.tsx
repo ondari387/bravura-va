@@ -5,14 +5,16 @@ import { PageHero } from "@/components/sections/PageHero";
 import { Section } from "@/components/ui/Section";
 import { Icon } from "@/components/ui/Icon";
 import { CTABand } from "@/components/sections/CTABand";
+import { CaseStudyCards } from "@/components/sections/CaseStudyCards";
+import { clients } from "@/content/clients";
 import { caseStudies } from "@/content/caseStudies";
 import { serviceBySlug } from "@/content/catalog";
 import { img } from "@/content/images";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
-  title: "Case Studies & Illustrative Use Cases | Tendaji VA",
-  description: "How Tendaji VA structures virtual assistant support for e-commerce stores, SaaS founders, real estate teams and home service businesses. Illustrative examples.",
+  title: "Virtual Assistant Case Studies | Tendaji VA",
+  description: "See how our team supports Cleantique, Aunty Nyumbani, Bravura, Crewserve and Upholuxe Cleaners: the problem, the work we took on and what changed.",
   path: "/case-studies/",
 });
 
@@ -21,12 +23,16 @@ export default function CaseStudiesPage() {
     <>
       <PageHero
         crumbs={[{ name: "Case Studies", href: "/case-studies/" }]}
-        eyebrow="Case studies"
-        title="What Delegation Can Look Like in Practice."
-        description={<p>Tendaji VA is a new company, so we won&apos;t show you invented success stories. Below are <strong className="text-ink">illustrative use cases</strong>, realistic scenarios showing how support is typically scoped and implemented. Verified client case studies will be published here, with permission, as they become available.</p>}
+        title="Virtual Assistant Case Studies"
+        description="Five businesses, the work that was slowing them down and what our team took off their plate. Delivered by the people behind Tendaji VA and Bravura, our design and development company."
         compact
       />
-      <Section tone="off">
+      <Section tone="off"><CaseStudyCards items={clients} as="h2" /></Section>
+      <Section tone="white" className="!pb-0">
+        <h2 className="h-section max-w-3xl">More Ways a Virtual Assistant Can Help</h2>
+        <p className="lead mt-4 max-w-3xl">These four are example scenarios, not client stories. They show how support is usually set up for other kinds of business.</p>
+      </Section>
+      <Section tone="white">
         <div className="space-y-10">
           {caseStudies.map((c, idx) => (
             <article key={c.slug} id={c.slug} className="overflow-hidden rounded-[2.5rem] bg-white shadow-card">
@@ -37,23 +43,23 @@ export default function CaseStudiesPage() {
                 </div>
                 <div className="p-7 sm:p-10">
                   <p className="text-sm font-semibold text-teal">{c.industry} | {c.country}</p>
-                  <h2 className="mt-2 font-heading text-2xl font-extrabold sm:text-3xl">{c.title}</h2>
+                  <h3 className="mt-2 font-heading text-2xl font-extrabold sm:text-3xl">{c.title}</h3>
                   <div className="mt-6 grid gap-6 sm:grid-cols-2">
-                    <div><h3 className="font-heading font-bold">{c.illustrative ? "Scenario background" : "Client background"}</h3><p className="mt-1.5 text-[15px] leading-relaxed text-ink-muted">{c.background}</p></div>
-                    <div><h3 className="font-heading font-bold">Business challenge</h3><p className="mt-1.5 text-[15px] leading-relaxed text-ink-muted">{c.challenge}</p></div>
+                    <div><h4 className="font-heading font-bold">{c.illustrative ? "Scenario background" : "Client background"}</h4><p className="mt-1.5 text-[15px] leading-relaxed text-ink-muted">{c.background}</p></div>
+                    <div><h4 className="font-heading font-bold">Business challenge</h4><p className="mt-1.5 text-[15px] leading-relaxed text-ink-muted">{c.challenge}</p></div>
                   </div>
                   <div className="mt-6 grid gap-6 sm:grid-cols-2">
                     <div className="rounded-2xl bg-aqua-pale p-5">
-                      <h3 className="font-heading font-bold">Support provided</h3>
+                      <h4 className="font-heading font-bold">Support provided</h4>
                       <ul className="mt-3 space-y-2">{c.support.map((s) => <li key={s} className="flex gap-2 text-[15px]"><Icon name="check" className="mt-0.5 h-4 w-4 shrink-0 text-teal" />{s}</li>)}</ul>
                     </div>
                     <div className="rounded-2xl bg-offwhite p-5">
-                      <h3 className="font-heading font-bold">Implementation</h3>
+                      <h4 className="font-heading font-bold">Implementation</h4>
                       <ol className="mt-3 space-y-2">{c.implementation.map((s, i) => <li key={s} className="flex gap-2 text-[15px]"><span className="font-heading font-bold text-teal">{i + 1}.</span>{s}</li>)}</ol>
                     </div>
                   </div>
                   <div className="mt-6">
-                    <h3 className="font-heading font-bold">{c.illustrative ? "What success looks like (goals, not reported results)" : "Verified results"}</h3>
+                    <h4 className="font-heading font-bold">{c.illustrative ? "What success looks like (goals, not reported results)" : "Verified results"}</h4>
                     <ul className="mt-3 grid gap-2 sm:grid-cols-2">{c.results.map((r) => <li key={r} className="flex gap-2 text-[15px] text-ink-muted"><Icon name="target" className="mt-0.5 h-4 w-4 shrink-0 text-orange" />{r}</li>)}</ul>
                   </div>
                   {c.feedback ? (

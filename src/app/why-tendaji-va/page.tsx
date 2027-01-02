@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { PageHero } from "@/components/sections/PageHero";
 import { Section, SectionHeading } from "@/components/ui/Section";
 import { Icon } from "@/components/ui/Icon";
+import { StatsStrip } from "@/components/sections/Results";
 import { WhyChoose } from "@/components/sections/WhyChoose";
 import { BusinessValue } from "@/components/sections/BusinessValue";
 import { HumanAI } from "@/components/sections/HumanAI";
@@ -40,7 +41,8 @@ export default function WhyPage() {
         image="womanGlasses"
       />
       <WhyChoose cta={false} />
-      <Section tone="teal">
+      <StatsStrip />
+      <Section tone="teal" className="border-t border-white/10">
         <div className="grid gap-12 lg:grid-cols-2">
           <div>
             <p className="eyebrow text-white">Our promises</p>

@@ -8,6 +8,8 @@ export const faqGroups: { id: string; title: string; faqs: FAQ[] }[] = [
       { q: "What does a virtual assistant actually do?", a: "A virtual assistant handles business tasks remotely, things like managing your inbox and calendar, replying to customer enquiries, updating your CRM, entering data, researching suppliers or prospects, coordinating projects, scheduling social posts or keeping your online store tidy. If a task is repeatable, can be explained, and can be done with online tools, it can usually be delegated." },
       { q: "How do I know which tasks to delegate first?", a: "Start with work that is frequent, time-consuming and doesn't need your personal expertise: inbox triage, scheduling, data entry, customer FAQs, follow-ups and reporting. On your consultation we'll walk through a typical week with you and suggest a sensible first set of tasks." },
       { q: "Do I need to have processes documented before I start?", a: "No. Many clients don't. During onboarding we'll capture how you like things done, often by recording a short screen walkthrough or writing a simple checklist together, and turn that into working notes your assistant follows and keeps up to date." },
+      { q: "Are your virtual assistants qualified?", a: "Yes. Our assistants are university-educated in Kenya, and we match you with someone who already has the skills and tool experience your tasks need." },
+      { q: "Can I hire more than one virtual assistant?", a: "Yes. You can start with one or build a team of ten or more. Tell us the roles and hours you need and we'll plan the matching and onboarding with you." },
       { q: "What's the difference between Tendaji VA and hiring a freelancer?", a: "With a freelancer you usually manage recruitment, quality, cover and continuity yourself. Tendaji VA provides a managed service: we help scope the work, match you with a suitable assistant, support onboarding and stay involved so communication and quality stay on track. Freelancers can be a great fit for one-off projects; a managed service suits ongoing support." },
     ],
   },
@@ -34,7 +36,7 @@ export const faqGroups: { id: string; title: string; faqs: FAQ[] }[] = [
     id: "pricing",
     title: "Pricing & engagement",
     faqs: [
-      { q: "How much does a virtual assistant cost?", a: "Pricing depends on the hours you need, the complexity and skill level of the work, required working-hour overlap and how long the engagement runs. We'll give you a clear quote after a short consultation, no hidden fees, and no obligation to proceed." },
+      { q: "How much does a virtual assistant cost?", a: "Support starts from $7 an hour per assistant. Your price depends on the hours you need, the complexity and skill level of the work, required working-hour overlap and how long the engagement runs. We'll give you a clear quote after a short consultation, no hidden fees, and no obligation to proceed." },
       { q: "Can I start with part-time support?", a: "Yes. Many businesses begin with a part-time arrangement covering their most time-consuming tasks, then adjust as they see what works. Part-time support is a sensible way to test delegation without a big commitment." },
       { q: "Can I scale support up or down?", a: "Flexibility is a core part of how we work. Support can be reviewed and adjusted as your workload changes, subject to the notice terms agreed in your engagement." },
     ],
@@ -52,7 +54,7 @@ export const faqGroups: { id: string; title: string; faqs: FAQ[] }[] = [
     id: "onboarding",
     title: "Onboarding & communication",
     faqs: [
-      { q: "What happens after the consultation?", a: "We'll summarise what we heard, recommend a support arrangement and send a proposal. Once you agree, we plan onboarding: tool access, communication channels, task priorities and how you'd like progress reported." },
+      { q: "What happens after the consultation?", a: "We'll summarise what we heard, recommend a support arrangement and send a proposal. Once you agree the scope, we match you with an assistant and start onboarding within 48 hours: tool access, communication channels, task priorities and how you'd like progress reported." },
       { q: "How will we communicate day to day?", a: "Through the channels you already use: Slack, Microsoft Teams, email, WhatsApp, Asana, Trello or similar. We agree response expectations and a regular check-in rhythm during onboarding so you always know what's in progress." },
       { q: "How do I track what my assistant is working on?", a: "We agree a reporting format that suits you: a shared task board, an end-of-day summary, a weekly report, or a combination. The goal is visibility without you having to chase updates." },
       { q: "Do you work with businesses outside the USA, UK, Australia and Canada?", a: "Our services are designed for businesses in the USA, UK, Australia and Canada, but we're happy to talk to businesses elsewhere if the working arrangement and time-zone overlap fit." },

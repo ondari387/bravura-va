@@ -8,7 +8,7 @@ import { WhatsAppFloat } from "@/components/layout/WhatsAppFloat";
 import { CookieConsent } from "@/components/layout/CookieConsent";
 import { Tracking } from "@/components/layout/Tracking";
 import { MobileCTA } from "@/components/layout/MobileCTA";
-import { SupportPrompt } from "@/components/layout/SupportPrompt";
+import { LeadPopup } from "@/components/layout/LeadPopup";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { orgSchema, websiteSchema } from "@/lib/seo";
 import { site } from "@/lib/site";
@@ -52,7 +52,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Footer />
           <WhatsAppFloat />
           <MobileCTA />
-          <SupportPrompt />
+          <LeadPopup />
           <CookieConsent />
           <Tracking />
         </BookingProvider>

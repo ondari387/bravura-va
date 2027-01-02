@@ -1,10 +1,11 @@
 ---
-title: "WordPress Virtual Assistant: Website Tasks You Can Hand Off"
-description: "The WordPress tasks a virtual assistant can take on, from updates, backups and content uploads to forms, SEO basics and WooCommerce, plus how to give safe admin access."
+title: "WordPress Virtual Assistant: Tasks, Cost and Setup"
+description: "What a WordPress virtual assistant does: updates, backups, blog uploads, SEO basics and WooCommerce. See costs, safe access and when you need a developer."
 category: "Hiring Guides"
 date: 2026-12-08
+updated: 2027-01-02
 image: womanTyping
-keywords: ["wordpress virtual assistant", "wordpress maintenance virtual assistant", "wordpress admin help", "woocommerce virtual assistant", "website virtual assistant"]
+keywords: ["wordpress virtual assistant", "wordpress virtual assistant services", "wordpress va", "woocommerce virtual assistant"]
 related: ["how-shopify-store-owners-can-use-virtual-assistants", "social-media-virtual-assistant", "virtual-assistant-security-checklist"]
 cta: "Want your website kept up to date without doing it yourself? Let's talk about WordPress support."
 ---
@@ -12,6 +13,18 @@ cta: "Want your website kept up to date without doing it yourself? Let's talk ab
 **A WordPress virtual assistant handles the regular work of running a website: plugin and theme updates, backups, uploading blog posts and pages, adding products, fixing broken links, managing forms and keeping basic SEO fields filled in. Major redesigns and custom code stay with a developer; the day-to-day upkeep does not need one.**
 
 Many small business websites run on WordPress. Once the site is built, it still needs someone to keep it updated, add content and fix small problems. When that falls to the owner, the site slowly goes stale. A virtual assistant can keep it current.
+
+## WordPress virtual assistant services at a glance
+
+| You need | Who to hire |
+|---|---|
+| Blog posts, pages and products uploaded | WordPress virtual assistant |
+| Plugin updates, backups and broken links | WordPress virtual assistant |
+| WooCommerce orders and stock | WordPress virtual assistant |
+| A new theme, custom feature or redesign | Developer or web agency |
+| A hacked site | Security specialist or host |
+
+If a job turns out to need a developer, [Bravura](https://bravura.co.ke/), our design and development company, builds websites, so you don't have to start a new search.
 
 ## Weekly and monthly upkeep
 
@@ -69,6 +82,10 @@ Our [virtual assistant security checklist](/blog/virtual-assistant-security-chec
 ### Is a WordPress virtual assistant the same as a developer?
 
 No. An assistant handles routine upkeep and content. Custom code, redesigns, hosting changes and fixing a hacked site need a developer.
+
+### How much does a WordPress virtual assistant cost?
+
+Our assistants start from $7 an hour. Small sites often need only a few hours a month.
 
 ### How often should WordPress be updated?
 

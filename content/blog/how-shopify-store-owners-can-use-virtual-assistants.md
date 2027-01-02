@@ -1,13 +1,16 @@
 ---
-title: "How Shopify Store Owners Can Use Virtual Assistants"
-description: "How Shopify store owners use virtual assistants: product listings, order admin, customer service, returns and inventory, plus how to grant access safely."
+title: "Shopify Virtual Assistant: What to Delegate and How"
+description: "What a Shopify virtual assistant can manage for your store: products, orders, customer service, returns and stock, plus costs and safe staff access."
 category: "Industry Guides"
 date: 2026-10-23
+updated: 2027-01-02
 image: womanDeskYellow
-keywords: ["Shopify virtual assistant", "ecommerce virtual assistant", "virtual assistant for online store", "Shopify store admin"]
+keywords: ["shopify virtual assistant", "virtual assistants for shopify stores", "virtual assistant for shopify", "ecommerce virtual assistant"]
 related: ["tasks-small-business-owners-can-delegate-to-virtual-assistants", "why-ai-alone-isnt-a-complete-customer-support-strategy", "how-much-does-a-virtual-assistant-cost"]
 cta: "Let's keep your Shopify store running smoothly, book a free call."
 ---
+
+**A Shopify virtual assistant runs the daily admin of your store: product uploads, orders, customer emails, returns, stock updates and reports. Most store owners start by handing over customer service, because it takes the most time and follows clear rules. Tendaji VA assistants start from $7 an hour.**
 
 Running a Shopify store means wearing a lot of hats. You're the product developer, marketer, customer service team and operations manager, often all before lunch. As sales grow, the daily admin grows with them.
 
@@ -103,6 +106,20 @@ Black Friday, Cyber Monday and holiday sales bring spikes in orders and enquirie
 - Prepare templates for common peak-season questions
 - Document shipping cut-off dates and holiday policies
 - Set up escalation rules for urgent issues
+
+## Common questions
+
+### Which virtual assistant services are best for Shopify store owners?
+
+Look for experience in Shopify admin itself, good written English and a clear process for refunds and complaints. Ask how they'd handle a late delivery before you hire.
+
+### Can a virtual assistant manage my whole Shopify store?
+
+They can run daily operations. Pricing, suppliers, advertising budgets and brand decisions should stay with you.
+
+### How much does a Shopify virtual assistant cost?
+
+From $7 an hour with Tendaji VA. Work out your own figure with the [savings calculator](/virtual-assistant-savings-calculator/).
 
 ## Wrapping up
 

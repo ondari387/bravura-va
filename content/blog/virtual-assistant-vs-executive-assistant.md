@@ -1,10 +1,11 @@
 ---
-title: "Virtual Assistant vs Executive Assistant: Which Do You Need?"
-description: "Virtual assistant or executive assistant? Compare roles, tasks, cost and when a remote executive virtual assistant gives you the best of both."
+title: "Executive Assistant vs Virtual Assistant: Key Differences"
+description: "Executive assistant vs virtual assistant: compare tasks, cost and judgment side by side, and see when an executive virtual assistant is the better choice."
 category: "Hiring Guides"
 date: 2026-12-04
+updated: 2027-01-02
 image: womanBlue
-keywords: ["virtual assistant vs executive assistant", "executive virtual assistant", "remote executive assistant", "virtual executive assistant", "do I need an executive assistant"]
+keywords: ["executive assistant vs virtual assistant", "virtual assistant vs executive assistant", "executive virtual assistant", "is a virtual executive assistant worth it"]
 related: ["virtual-assistant-vs-full-time-employee", "virtual-assistant-services-for-startup-founders", "what-does-a-virtual-assistant-do"]
 cta: "Not sure which kind of support you need? We'll help you scope it."
 ---
@@ -94,6 +95,20 @@ Learn more on our [executive virtual assistant service page](/services/executive
 3. Does anything have to be done in person?
 4. How many hours a week of support do I need?
 5. What can I afford, including employment costs?
+
+## Common questions
+
+### Is a virtual executive assistant worth it?
+
+Yes, if your inbox and calendar take hours every week and most of that work is online. If you need someone in the office, hire locally.
+
+### Which is better for a CEO: an executive assistant agency or a virtual assistant service?
+
+An executive assistant suits a CEO who needs one person managing their time. A virtual assistant service suits a CEO whose team also needs admin, research or customer support.
+
+### How much does an executive virtual assistant cost?
+
+General support with us starts from $7 an hour, and executive-level work can cost more. See [pricing](/pricing/).
 
 ## Getting the most from either role
 

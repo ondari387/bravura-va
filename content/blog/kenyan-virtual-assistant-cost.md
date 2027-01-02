@@ -1,28 +1,42 @@
 ---
-title: "How Much Does a Kenyan Virtual Assistant Cost in 2027?"
-description: "What a Kenyan virtual assistant costs in 2027, what drives the price, hourly vs monthly models and the hidden costs that make cheap VAs expensive."
+title: "How Much Is a Virtual Assistant in Kenya? 2027 Rates"
+description: "Virtual assistant rates in Kenya for 2027: what clients pay per hour, what VAs earn per month and what drives the price. Tendaji VA starts from $7 an hour."
 category: "Hiring Guides"
 date: 2026-12-17
+updated: 2027-01-02
 image: womanDeskYellow
-keywords: ["Kenyan virtual assistant cost", "virtual assistant rates Kenya", "how much is a VA in Kenya", "Kenya VA hourly rate 2027", "virtual assistant pricing Africa"]
+keywords: ["virtual assistant rates Kenya", "how much is a VA", "how much are virtual assistants paid", "Kenyan virtual assistant cost", "VA rates"]
 related: ["are-cheap-virtual-assistants-worth-it", "hourly-vs-monthly-virtual-assistant-services", "how-much-does-a-virtual-assistant-cost"]
 cta: "Want a clear quote in your currency? Tell us what you need and we'll price it."
 sources:
+  - ["PandaDesk: how to hire virtual assistants from Kenya, 2026", "https://pandadesk.pro/resources/employers/hire-virtual-assistant-kenya"]
   - ["Clutch: Top Virtual Assistant Services in Kenya (rate bands)", "https://clutch.co/ke/bpo/virtual-assistant"]
   - ["Example of an advertised rate: eVirtualAssistants Kenya page", "https://www.evirtualassistants.com/virtual-assistant-kenya"]
 ---
 
-**A Kenyan virtual assistant typically costs a fraction of a local hire in the US, UK, Australia or the Gulf. Advertised rates start from a few dollars an hour, and most established Kenyan VA companies sit in the under-$25-an-hour band on directories such as Clutch. What you actually pay depends on skills, hours, the service model and what's included, so compare the full service rather than the headline rate.**
+**A Kenyan virtual assistant typically costs a fraction of a local hire in the US, UK, Australia or the Gulf. Tendaji VA assistants start from $7 an hour. Across the market, advertised rates start from a few dollars an hour, and most established Kenyan VA companies sit in the under-$25-an-hour band on directories such as Clutch. What you actually pay depends on skills, hours, the service model and what's included, so compare the full service rather than the headline rate.**
 
 Price is usually the first question businesses ask, and the hardest to answer from a website. Here's how Kenyan VA pricing really works in 2027, so you can compare quotes properly.
 
 ## The price range you'll see
 
-- **Very low advertised rates:** some providers advertise Kenyan VAs from around $4 an hour. These usually mean a freelancer-style arrangement with little management, cover or quality control.
+- **Very low advertised rates:** some marketplaces advertise Kenyan VAs from around $3 to $4 an hour. Check whether matching, management and cover are included.
 - **Managed agency rates:** most established VA companies listed in Kenya on Clutch sit in the under-$25-an-hour band, with the price reflecting matching, onboarding, quality checks and cover.
 - **Specialist rates:** bookkeeping, executive support, graphic design or technical work usually costs more than general admin.
 
 Whatever the rate, it's still far below the full cost of a local employee once you add salary, payroll taxes, benefits, equipment and office space. See [Virtual Assistant vs Full-Time Employee](/blog/virtual-assistant-vs-full-time-employee/).
+
+## How much are virtual assistants paid in Kenya?
+
+What a client pays and what an assistant earns are different numbers. PandaDesk, a hiring platform, suggested these monthly budgets for full-time assistants hired directly in Kenya in 2026:
+
+| Experience | Monthly pay |
+|---|---|
+| Entry level (0 to 2 years) | $250 to $600 |
+| Mid level (3 to 5 years) | $400 to $950 |
+| Expert (5+ years) | $650 to $1,500 |
+
+An agency rate also covers recruiting, matching, management and cover. If you're an assistant looking for work, read [how to become a virtual assistant in Kenya](/blog/how-to-become-a-virtual-assistant-in-kenya/).
 
 ## What drives the price
 
@@ -81,6 +95,6 @@ Very low rates often mean very low pay for the assistant, which leads to high tu
 
 ## How Tendaji VA prices
 
-We quote in US dollars, British pounds, Australian dollars or Canadian dollars, based on your tasks, hours and required overlap. Every quote states what's included, the minimum term and the notice period, with no hidden fees. Matching, onboarding and regular check-ins are part of the service.
+Our assistants start from **$7 an hour**, with matching, onboarding and regular check-ins included. We quote in US dollars, British pounds, Australian dollars or Canadian dollars, based on your tasks, hours and required overlap. Try the [savings calculator](/virtual-assistant-savings-calculator/) to compare that with a local hire. Every quote states what's included, the minimum term and the notice period, with no hidden fees.
 
 [Request a free quote](/book-a-call/) and we'll show you exactly what your budget buys.

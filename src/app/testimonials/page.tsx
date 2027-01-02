@@ -8,8 +8,8 @@ import { publishedTestimonials } from "@/content/testimonials";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
-  title: "Testimonials | Verified Client Experiences | Tendaji VA",
-  description: "Verified client experiences with Tendaji VA. We only publish genuine testimonials with client permission, never invented reviews or ratings.",
+  title: "Client Reviews and Testimonials | Tendaji VA",
+  description: "Read genuine client reviews of the team behind Tendaji VA, including Google reviews of Bravura, our design and development company. No invented ratings.",
   path: "/testimonials/",
 });
 
@@ -20,7 +20,7 @@ export default function TestimonialsPage() {
         crumbs={[{ name: "Testimonials", href: "/testimonials/" }]}
         eyebrow="Testimonials"
         title="Real Feedback From Real Clients. Nothing Else."
-        description={publishedTestimonials.length ? "Here's what clients say about working with Tendaji VA, shared with their permission." : "We're a new company, and we've chosen not to fill this page with placeholder praise. Verified testimonials will appear here as our clients share their experiences."}
+        description={publishedTestimonials.length ? "These are public Google reviews of Bravura, our design and development company, quoted word for word. The same team supports Tendaji VA clients." : "We're a new company, and we've chosen not to fill this page with placeholder praise. Verified testimonials will appear here as our clients share their experiences."}
         compact
       />
       <Testimonials tone="off" />
@@ -28,8 +28,8 @@ export default function TestimonialsPage() {
         <SectionHeading eyebrow="Our standard" title="How We Handle Reviews" />
         <div className="mx-auto mt-12 grid max-w-5xl gap-5 md:grid-cols-3">
           {[
-            { t: "Genuine clients only", d: "Every testimonial comes from a real client who has worked with us.", i: "userCheck" as const },
-            { t: "Published with permission", d: "We only publish names, photos and quotes with written consent.", i: "checkCircle" as const },
+            { t: "Genuine clients only", d: "Every review comes from a real client of our team, and we say where it was left.", i: "userCheck" as const },
+            { t: "Permission or public source", d: "Direct testimonials need written consent. Google reviews are public, and we link to them.", i: "checkCircle" as const },
             { t: "No invented ratings", d: "We don't fabricate star ratings or review counts on this site or in search markup.", i: "shield" as const },
           ].map((x) => (
             <div key={x.t} className="rounded-3xl bg-offwhite p-7 text-center">
@@ -40,7 +40,7 @@ export default function TestimonialsPage() {
           ))}
         </div>
       </Section>
-      <CTABand title="Be One of Our First Success Stories." description="Early clients get our full attention as we build Tendaji VA. Let's talk about what you'd like to delegate." />
+      <CTABand title="Ready to Hand Something Over?" description="Tell us what's taking up your week and we'll match you with an assistant within 48 hours." />
     </>
   );
 }
