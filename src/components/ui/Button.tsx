@@ -6,9 +6,9 @@ type Variant = "primary" | "secondary" | "orange" | "dark" | "ghost" | "outlineL
 const base =
   "inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 font-heading text-[15px] font-bold transition duration-200 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-orange/50 disabled:cursor-not-allowed disabled:opacity-60 whitespace-nowrap";
 const variants: Record<Variant, string> = {
-  primary: "bg-aqua text-teal hover:bg-teal hover:text-white shadow-[0_10px_24px_-10px_rgba(89,196,208,0.9)]",
+  primary: "bg-aqua text-teal hover:bg-orange shadow-[0_10px_24px_-10px_rgba(89,196,208,0.9)]",
   secondary: "bg-white text-teal ring-1 ring-teal/10 hover:ring-aqua hover:text-teal hover:shadow-card",
-  orange: "bg-orange text-teal hover:bg-teal hover:text-white",
+  orange: "bg-orange text-teal hover:bg-aqua",
   dark: "bg-teal text-white hover:bg-aqua hover:text-teal",
   ghost: "text-teal underline-offset-4 hover:underline px-0 py-1",
   outlineLight: "ring-1 ring-white/40 text-white hover:bg-white hover:text-teal",

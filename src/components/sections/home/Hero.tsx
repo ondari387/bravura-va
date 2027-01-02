@@ -37,21 +37,17 @@ export function HomeHero() {
           <div aria-hidden="true" className="bg-dots absolute bottom-0 right-4 h-28 w-40" />
           <div className="absolute bottom-0 left-[8%] right-[4%] top-[6%] overflow-hidden rounded-t-[999px] rounded-b-[3rem] shadow-lift">
             <Image
-              src={img.heroVA.src}
-              alt="Smiling remote assistant with headphones at work (illustrative stock photo)"
-              fill priority sizes="(min-width:1024px) 520px, 80vw" className="object-cover object-[50%_20%]"
+              src={img.vaHeadset.src}
+              alt={img.vaHeadset.alt}
+              fill priority sizes="(min-width:1024px) 520px, 80vw" className="object-cover object-[56%_50%]"
             />
           </div>
-          <div className="absolute -left-2 bottom-16 z-10 w-[230px] animate-float rounded-3xl bg-white p-5 shadow-lift sm:-left-8 sm:w-[260px]">
+          <div className="absolute -left-1 -bottom-5 z-10 w-[230px] animate-float rounded-3xl bg-white p-5 shadow-lift sm:-left-8 sm:bottom-6 sm:w-[260px]">
             <div className="flex items-center gap-3">
               <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-orange text-teal"><Icon name="checkCircle" className="h-6 w-6" /></span>
               <p className="font-heading text-[17px] font-extrabold leading-tight text-ink">Less Admin. More Growth.</p>
             </div>
             <p className="mt-2 text-sm text-ink-muted">Real people helping you get more done.</p>
-          </div>
-          <div className="absolute right-2 top-[42%] z-10 hidden items-center gap-2 rounded-full bg-white px-4 py-2.5 shadow-card sm:flex">
-            <span className="relative flex h-2.5 w-2.5"><span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-aqua opacity-75" /><span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-aqua" /></span>
-            <span className="text-sm font-semibold text-ink">Inbox handled</span>
           </div>
         </div>
       </div>
