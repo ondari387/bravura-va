@@ -21,8 +21,8 @@ export function Results() {
     <Section tone="white" id="results">
       <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
         <div>
-          <h2 className="h-section">Get About 15 Hours Back Every Week</h2>
-          <p className="lead mt-5 max-w-lg">That&apos;s what we save a typical client. Your assistant takes on the everyday jobs, and you spend the time on customers, sales or going home earlier.</p>
+          <h2 className="h-section">Get Up to 40 Hours Back Every Week</h2>
+          <p className="lead mt-5 max-w-lg">A full-time assistant adds a whole working week to yours. Not ready for that? Start part-time. Our clients save about 15 hours a week on average.</p>
           <ul className="mt-6 divide-y divide-teal/10">
           {handedOver.map((h) => (
             <li key={h.href}>
@@ -34,7 +34,7 @@ export function Results() {
             </li>
           ))}
           </ul>
-          <p className="mt-4 text-sm text-ink-muted">Hours saved are our own estimate, averaged across clients.</p>
+          <p className="mt-4 text-sm text-ink-muted">40 hours is based on a full-time assistant. The 15-hour average is our own estimate.</p>
         </div>
         <div className="relative order-first aspect-[4/3] overflow-hidden rounded-5xl lg:order-last lg:aspect-[4/5]">
           <Image src={img.vaHomeOffice.src} alt={img.vaHomeOffice.alt} fill sizes="(min-width:1024px) 560px, 92vw" className="object-cover object-[46%_50%]" />

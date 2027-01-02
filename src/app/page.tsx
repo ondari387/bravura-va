@@ -3,6 +3,7 @@ import { HomeHero } from "@/components/sections/home/Hero";
 import { ToolsMarquee } from "@/components/sections/ToolsMarquee";
 import { Results } from "@/components/sections/Results";
 import { Delegate } from "@/components/sections/home/Delegate";
+import { Reasons } from "@/components/sections/home/Reasons";
 import { Directory } from "@/components/sections/home/Directory";
 import { CaseStudyCards } from "@/components/sections/CaseStudyCards";
 import { HowItWorks } from "@/components/sections/HowItWorks";
@@ -26,7 +27,7 @@ export const metadata: Metadata = pageMeta({
 
 /**
  * Homepage order follows the questions a buyer asks:
- * Does it work? What can you do? What does it cost? How does it start? Who says so? What else should I know?
+ * Does it work? What can you do? Why you? What does it cost? How does it start? Who says so? What else should I know?
  */
 export default function HomePage() {
   return (
@@ -35,7 +36,8 @@ export default function HomePage() {
       <ToolsMarquee />
       <Results />
       <Delegate />
-      <Section tone="white" id="pricing">
+      <Reasons />
+      <Section tone="off" id="pricing">
         <SectionHeading title="Virtual Assistants From $7 an Hour" description="Choose hourly help or a monthly package. Every arrangement is quoted in writing before you commit." />
         <div className="mt-12"><PricingCards /></div>
         <p className="mt-8 text-center text-ink-muted"><a href="/pricing/" className="font-semibold text-teal underline">How pricing works</a></p>

@@ -77,7 +77,7 @@ export default function CaseStudiesPage() {
           ))}
         </div>
       </Section>
-      <CTABand title="Want to Map Out Your Own Use Case?" description="On a free consultation we'll sketch what support could look like for your business: the tasks, the workflow and the first month." />
+      <CTABand title="Want to Map Out Your Own Use Case?" description="Tap the jobs you'd hand over. On a free call we'll sketch the tasks, the workflow and your first month." />
     </>
   );
 }

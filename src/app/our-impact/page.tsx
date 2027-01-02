@@ -57,7 +57,7 @@ export default function ImpactPage() {
         </div>
       </Section>
       <FAQSection faqs={faqs} title="Questions About Our Impact" tone="white" />
-      <CTABand title="Which Task Will You Hand Over First?" description="Tell us what's taking up your week. We'll match you with an assistant within 48 hours, from $7 an hour." />
+      <CTABand />
     </>
   );
 }
