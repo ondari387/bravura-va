@@ -1,6 +1,6 @@
 /**
  * CLIENTS AND CASE STUDIES
- * The work below was delivered by our team, including Bravura, our design and development company.
+ * The work below was delivered by our team of assistants, designers and developers.
  * Every number is countable: published pages, articles and features on the client's own website, checked on `checked`.
  *
  * `hoursSaved` is the owner's weekly estimate for each client (2 January 2027). Replace it with the client's own
@@ -76,7 +76,7 @@ export const clients: ClientCase[] = [
     industry: "Design and digital agency", location: "Nairobi, Kenya",
     title: "How Bravura Runs Its Agency Back Office With the Same Team",
     metaTitle: "Bravura Case Study: Back-Office Support for an Agency",
-    metaDescription: "Bravura is part of the Tendaji VA group. See how one shared team handles its content, portfolio, enquiries and website: 98 articles and counting.",
+    metaDescription: "How the Tendaji VA team handles content, portfolio, enquiries and website upkeep for Bravura, our own design brand: 98 articles and counting.",
     summary: "Our own design and development company, supported by the same people who support our clients.",
     numbers: [{ value: "98", label: "published articles" }, { value: "30+", label: "brands supported" }, { value: "5.0", label: "Google rating, 7 reviews" }],
     hoursSaved: "~15 hrs",

@@ -44,7 +44,7 @@ export async function POST(req: Request) {
   };
 
   const webhook = process.env.FORM_WEBHOOK_URL;
-  if (!supabaseConfigured && !webhook) {
+  if (!supabaseConfigured && !webhook && !resendConfigured) {
     if (process.env.NODE_ENV !== "production") {
       console.info("[enquiry] No storage configured. Submission logged only:", record);
       return Response.json({ ok: true, delivered: false });
@@ -52,9 +52,10 @@ export async function POST(req: Request) {
     return Response.json({ ok: false, notConfigured: true, error: "Our online form isn't connected yet." }, { status: 503 });
   }
 
-  // 1. Save the enquiry (Supabase first, optional webhook as well).
-  try {
-    if (supabaseConfigured) {
+  // 1. Save the enquiry. Each route is tried on its own, so one being down never loses a lead.
+  let delivered = false;
+  if (supabaseConfigured) {
+    try {
       const base = {
         form_type: record.formType, name: record.name, email: record.email, phone: record.phone || null,
         company: record.company || null, country: record.country || null, service: record.service || null,
@@ -72,24 +73,27 @@ export async function POST(req: Request) {
         const notes = [record.budget && `Budget: ${record.budget}`, record.contactMethod && `Preferred contact: ${record.contactMethod}`, Object.keys(record.utm).length && `Source: ${JSON.stringify(record.utm)}`].filter(Boolean).join("\n");
         await supabaseInsert("enquiries", { ...base, message: notes ? `${record.message}\n\n${notes}` : record.message });
       }
-    }
-    if (webhook) {
-      const r = await fetch(webhook, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...record, consent: true }) });
-      if (!r.ok && !supabaseConfigured) throw new Error(`Webhook responded ${r.status}`);
-    }
-  } catch (e) {
-    console.error("[enquiry] saving failed", e);
-    return Response.json({ ok: false, error: "We couldn't send your message just now." }, { status: 502 });
+      delivered = true;
+    } catch (e) { console.error("[enquiry] saving to Supabase failed", e); }
+  }
+  if (webhook) {
+    try {
+      const r = await fetch(webhook, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...record, consent: true }), signal: AbortSignal.timeout(8000) });
+      if (!r.ok) throw new Error(`Webhook responded ${r.status}`);
+      delivered = true;
+    } catch (e) { console.error("[enquiry] webhook failed", e); }
   }
 
-  // 2. Email notifications. The enquiry is already saved, so email problems don't fail the request.
+  // 2. Email. The notification on its own is enough to count the enquiry as delivered.
   if (resendConfigured) {
     const notifyTo = (process.env.NOTIFY_EMAIL || "va@tendaji-va.co.ke").split(",").map((s) => s.trim()).filter(Boolean);
     const jobs: Promise<unknown>[] = [sendEmail({ to: notifyTo, replyTo: record.email, ...notificationEmail(record) })];
     if (process.env.SEND_AUTOREPLY === "true") jobs.push(sendEmail({ to: record.email, replyTo: notifyTo[0], ...autoReplyEmail(record) }));
     const results = await Promise.allSettled(jobs);
+    if (results[0].status === "fulfilled") delivered = true;
     results.forEach((r) => { if (r.status === "rejected") console.error("[enquiry] email failed", r.reason); });
   }
 
+  if (!delivered) return Response.json({ ok: false, error: "We couldn't send your message just now. Please message us on WhatsApp or try again." }, { status: 502 });
   return Response.json({ ok: true, delivered: true });
 }

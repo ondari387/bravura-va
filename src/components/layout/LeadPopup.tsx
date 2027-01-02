@@ -4,12 +4,10 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Icon } from "@/components/ui/Icon";
-import { buttonClass } from "@/components/ui/Button";
 import { img } from "@/content/images";
 import { isEmail, isPhone } from "@/lib/forms";
 import { getAttribution } from "@/lib/attribution";
 import { track } from "@/lib/analytics";
-import { cn } from "@/lib/cn";
 
 /**
  * Lead pop-up: collects an email address and phone number.
@@ -22,6 +20,9 @@ import { cn } from "@/lib/cn";
  */
 const SHOW_AFTER_SECONDS = 15;
 const REPEAT_AFTER_SECONDS: number | null = null;
+
+/** Own style, because the shared orange button turns dark teal on hover and would vanish on this panel. */
+const popupButton = "flex w-full items-center justify-center rounded-full bg-orange px-6 py-4 font-heading text-base font-bold text-teal transition hover:bg-white focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-aqua disabled:cursor-wait disabled:opacity-70";
 
 const DONE = "tva-lead-done";
 const CLOSED = "tva-lead-closed";
@@ -134,7 +135,7 @@ export function LeadPopup() {
             <div role="status">
               <h2 id="lead-popup-title" className="font-heading text-2xl font-extrabold text-white md:text-4xl">Thank you. We&apos;ll be in touch.</h2>
               <p className="mt-3 text-white/80">Someone from our Nairobi team will contact you to talk through your tasks and match you with an assistant.</p>
-              <button type="button" onClick={close} className={buttonClass("orange", "mt-6")}>Back to the site</button>
+              <button type="button" onClick={close} className={`${popupButton} mt-6`}>Back to the site</button>
             </div>
           ) : (
             <>
@@ -154,7 +155,7 @@ export function LeadPopup() {
                   {errors.phone && <p id="lp-phone-err" role="alert" className="mt-1.5 text-sm text-orange">{errors.phone}</p>}
                 </div>
                 <input aria-hidden="true" tabIndex={-1} autoComplete="off" value={hp} onChange={(e) => setHp(e.target.value)} className="absolute -left-[9999px] h-0 w-0" />
-                <button type="submit" disabled={state === "sending"} className={cn(buttonClass("orange", "w-full"), "hover:bg-aqua hover:text-teal")}>
+                <button type="submit" disabled={state === "sending"} className={popupButton}>
                   {state === "sending" ? "Sending..." : "Match Me With a VA"}
                 </button>
                 {errors.form && <p role="alert" className="text-sm text-orange">{errors.form}</p>}

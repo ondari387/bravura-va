@@ -9,7 +9,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
   title: "Client Reviews and Testimonials | Tendaji VA",
-  description: "Read genuine client reviews of the team behind Tendaji VA, including Google reviews of Bravura, our design and development company. No invented ratings.",
+  description: "Read genuine Google reviews from clients of the Tendaji VA design and development team. Real people, real words and no invented ratings.",
   path: "/testimonials/",
 });
 
@@ -20,10 +20,10 @@ export default function TestimonialsPage() {
         crumbs={[{ name: "Testimonials", href: "/testimonials/" }]}
         eyebrow="Testimonials"
         title="Real Feedback From Real Clients. Nothing Else."
-        description={publishedTestimonials.length ? "These are public Google reviews of Bravura, our design and development company, quoted word for word. The same team supports Tendaji VA clients." : "We're a new company, and we've chosen not to fill this page with placeholder praise. Verified testimonials will appear here as our clients share their experiences."}
+        description={publishedTestimonials.length ? "These are excerpts from public Google reviews, in the reviewers' own words. We link to the full versions so you can check them." : "We're a new company, and we've chosen not to fill this page with placeholder praise. Verified testimonials will appear here as our clients share their experiences."}
         compact
       />
-      <Testimonials tone="off" />
+      <Testimonials tone="off" all />
       <Section tone="white">
         <SectionHeading eyebrow="Our standard" title="How We Handle Reviews" />
         <div className="mx-auto mt-12 grid max-w-5xl gap-5 md:grid-cols-3">

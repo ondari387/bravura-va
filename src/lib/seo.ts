@@ -46,7 +46,6 @@ export const orgSchema = {
   telephone: site.phone,
   slogan: site.tagline,
   priceRange: "From $7 per hour",
-  subOrganization: { "@type": "Organization", name: "Bravura", url: "https://bravura.co.ke/" },
   address: { "@type": "PostalAddress", addressLocality: "Nairobi", addressCountry: "KE" },
   areaServed: [...["United States", "United Kingdom", "Australia", "Canada", "New Zealand", "Ireland", "United Arab Emirates"].map((name) => ({ "@type": "Country", name })), { "@type": "Place", name: "Worldwide" }],
   contactPoint: [{ "@type": "ContactPoint", telephone: site.phone, email: site.email, contactType: "sales", availableLanguage: ["English"] }],

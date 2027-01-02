@@ -78,7 +78,7 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
             <h2 className="h-section mt-14">What Changed</h2>
             <ul className="mt-6 space-y-3">{c.outcome.map((o) => <li key={o} className="flex gap-3 text-lg"><Icon name="checkCircle" className="mt-1 h-5 w-5 shrink-0 text-teal" />{o}</li>)}</ul>
             <p className="mt-8 text-sm text-ink-muted">
-              {c.group ? "Bravura is part of the Tendaji VA group, so this is our own company's story rather than an outside client's. " : "This work was delivered by our team at Bravura, the design and development company in the Tendaji VA group. "}
+              {c.group ? "Bravura is our own design and development brand, so this is our story rather than an outside client's. " : "This work was delivered by the Tendaji VA team, including our designers and developers. "}
               Figures were checked on <time dateTime={checked}>2 January 2027</time>.
             </p>
           </div>

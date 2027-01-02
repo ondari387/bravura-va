@@ -48,7 +48,7 @@ export default function AboutPage() {
             <h2 className="h-section mt-4">A Remote Support Partner, Not Just Another Outsourcing Provider</h2>
             <div className="lead mt-6 space-y-4">
               <p>We provide professional, human-led virtual assistance across administration, customer service, sales support, operations, and creative and technical work. Our assistants work inside our clients&apos; tools as an extension of their teams.</p>
-              <p>Tendaji VA is the parent company of <a href="https://bravura.co.ke/" target="_blank" rel="noopener" className="font-semibold text-teal underline">Bravura</a>, a design, branding and web development agency in Nairobi. The same people work across both, so your assistant can call on designers, developers and marketers when a task needs them. See what that team has done in our <Link href="/case-studies/" className="font-semibold text-teal underline">case studies</Link>.</p>
+              <p>Our team also includes designers, developers and marketers. Your assistant can call on designers, developers and marketers when a task needs them. See what the team has done in our <Link href="/case-studies/" className="font-semibold text-teal underline">case studies</Link>.</p>
             </div>
           </div>
           <div>
@@ -57,7 +57,7 @@ export default function AboutPage() {
             <div className="lead mt-6 space-y-4">
               <p>Too many business owners spend their best hours on work that someone else could do well. Meanwhile, Nairobi is full of capable, educated professionals ready to do exactly that work for international businesses.</p>
               <p>Tendaji VA exists to connect the two: giving business owners more time and focus, and creating meaningful remote careers in Kenya.</p>
-              <p>Our name comes from Swahili, where <em>tendaji</em> describes someone active and effective: a doer. That is the kind of assistant we want every client to work with. (We were previously called Bravura VA.)</p>
+              <p>Our name comes from Swahili, where <em>tendaji</em> describes someone active and effective: a doer. That is the kind of assistant we want every client to work with.</p>
             </div>
           </div>
         </div>

@@ -24,7 +24,7 @@ export default function CaseStudiesPage() {
       <PageHero
         crumbs={[{ name: "Case Studies", href: "/case-studies/" }]}
         title="Virtual Assistant Case Studies"
-        description="Five businesses, the work that was slowing them down and what our team took off their plate. Delivered by the people behind Tendaji VA and Bravura, our design and development company."
+        description="Five businesses, the work that was slowing them down and what our team took off their plate. Delivered by the Tendaji VA team of assistants, designers and developers."
         compact
       />
       <Section tone="off"><CaseStudyCards items={clients} as="h2" /></Section>
